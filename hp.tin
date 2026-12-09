@@ -4,7 +4,7 @@
 #class hp open
 
 #nop TODO: optional prefix/thing in non-regexp action, it's possible, find the syntax;
-#action {HP[%d/%d +%d/%d ~%d/%d] FC[%d/%d] SS[%*] [%w] CR[%d] EH[%*]}
+#action {HP[%d/%d +%d/%d ~%d/%d] SS[%*] [%w] CR[%d] EH[%*]}
 {
     #nop #line gag;
     #var my[hp][current] %1;
@@ -15,13 +15,13 @@
     #var my[stagger][current] %5;
     #var my[stagger][max] %6;
     #math my[stagger][perc] {%5 * 100 / %6};
-    #var my[focus][current] %7;
-    #var my[focus][max] %8;
-    #math my[focus][perc] {%7 * 100 / %8};
-    #var my[shapeshift] {%9};
-    #var my[round] %11;
+    #nop #var my[focus][current] %7;
+    #nop #var my[focus][max] %8;
+    #nop #math my[focus][perc] {%7 * 100 / %8};
+    #var my[shapeshift] {%7};
+    #var my[round] %9;
 
-    #regexp {%12} {%w:%d} {
+    #regexp {%10} {%w:%d} {
         #var enemy[name] {&1};
         #var enemy[hp] {&2};
     } {
@@ -129,9 +129,25 @@
 	} {
         #format my[focus][delta] 0;
     };
+
+    #if {$my[stagger][current] != $my[stagger][last]} {
+		#math my[stagger][delta] {$my[stagger][current] - $my[stagger][last]};
+		#variable my[stagger][last] $my[stagger][current];
+	} {
+        #format my[stagger][delta] 0;
+    };
+
+    #if {$my[barrier][current] != $my[barrier][last]} {
+		#math my[barrier][delta] {$my[barrier][current] - $my[barrier][last]};
+		#variable my[barrier][last] $my[barrier][current];
+	} {
+        #format my[barrier][delta] 0;
+    };
 	
     #variable my[hp][graph] {@create_bar{$my[hp][current];$my[hp][max];$my[hp][delta];<bfb>;$gset[graph_text];20}};
     #variable my[focus][graph] {@create_bar{$my[focus][current];$my[focus][max];$my[focus][delta];<abd>;$gset[graph_text];20}};
+    #variable my[stagger][graph] {@create_bar{$my[stagger][current];$my[stagger][max];$my[stagger][delta];<abd>;$gset[graph_text];20}};
+    #variable my[barrier][graph] {@create_bar{$my[barrier][current];$my[barrier][max];$my[barrier][delta];<abd>;$gset[graph_text];20}};
     
     #nop #var	enemy[graph]		{@graph{$enemy[hp];100}};
 	#format hp			{%+4s} {@colscale{$my[hp][current];$my[hp][max]}};
@@ -139,24 +155,28 @@
 	#format focus			{%+4s} {@colscale{$my[focus][current];$my[focus][max]}};
 	#format focus_max		{%-4s} {<128>$my[focus][max]<088>};
     #if {"$enemy[name]" != ""} {
-        #format ehealth		{%-3s} {$enemy[name] @colscale{$enemy[hp];100;%}};
+        #format ehealth		{%-3s} {@colscale{$enemy[hp];100;%}};
+        #format ename        {%.4s} {$enemy[name]};
     } {
-        #variable ehealth	{};
+        #variable ehealth {    };
+        #variable ename {    };
     };	
-    #format round       {%-7d} {$my[round]};
-    #format barrier     {%-4s} {@colscale{$my[barrier][current];$my[barrier][max]}};
-    #format stagger     {%-4s} {@colscaleinv{$my[stagger][current];$my[stagger][max]}};
+    #format round       {%-4d} {$my[round]};
 
     #if {"$my[shapeshift]" != "none"}
     {
         #var ss {${scol}SS <bff>$my[shapeshift] $scol|<088> }
     } {
-        #var ss {}
+        #var ss {${scol}SS $scol|<088> }
     };
 
-    #line ignore #showme {${ss}${scol}MI<088> $my[minions][string] $scol| BU<088> $my[buffs][string] $scol| CD<088> $my[cooldowns][string]${scol}                                                    } {-6} {0};
-	#line ignore #showme {${scol}HP $my[hp][graph]  ${scol}BA <088>$barrier  ${scol}CR <088>$round ${scol}EH <088>$ehealth                 } {-4} {0};
-	#line ignore #showme {${scol}FC $my[focus][graph]  ${scol}ST <088>$stagger  ${scol}BS <088>435/153 ${scol}EB <088>$enemy[buffs][string]                             } {-3} {0};
+    #nop  ${scol}CR <088>$round EH <088>$ehealth  ${scol}BS <088>435/153;
+
+    #line ignore #showme {${ss}${scol}MI<088> $my[minions][string]                                                     } {-7} {0};
+	#line ignore #showme {${scol}HP $my[hp][graph]  ${scol}CR <088>$round  ${scol}CD $my[cooldowns][string]                 } {-5} {0};
+	#line ignore #showme {${scol}BA $my[barrier][graph]  ${scol}EH $ehealth  ${scol}BU <088>$my[buffs][string]                             } {-4} {0};
+    #line ignore #showme {${scol}ST $my[stagger][graph]  ${scol}EN <088>$ename  ${scol}EB <088>$enemy[buffs][string]                             } {-3} {0};
+
 }
 
 #alias {heart_beat} {

@@ -18,7 +18,7 @@ F 1048839
 
 G 0
 
-I 547
+I 23
 
 L {ASCII NESW LINE} {NO EXITS} {x}
 L {ASCII NESW LINE} {N} {o}
@@ -382,7 +382,7 @@ T {xtest} {<108> ▢ <088>} {}
 
 
 
-R {1}{0}{<238>}{Gloomrest Town Square (s,e,w,n,ne,se,sw,nw)}{<238>[ ]<088>}{This is the center of Gloomrest. }{Gloomrest}{cot}{townsquare}{}{1.000}{}
+R {1}{0}{<268>}{Gloomrest Town Square (s,e,w,n,ne,se,sw,nw)}{<268>{<178>+<268>}<088>}{This is the center of Gloomrest. }{Gloomrest}{cot}{shrine}{}{1.000}{}
 E {2}{s}{s}{4}{0}{}{1.000}{}{0.00}
 E {3}{e}{e}{2}{0}{}{1.000}{}{0.00}
 E {4}{w}{w}{8}{0}{}{1.000}{}{0.00}
@@ -442,7 +442,6 @@ R {8}{0}{<238>}{Gloomrest Town Square (e,s,n,ne)}{<238>[ ]<088>}{A boring an emp
 E {1}{ne}{ne}{3}{0}{}{1.000}{}{0.00}
 E {4}{n}{n}{1}{0}{}{1.000}{}{0.00}
 E {2}{e}{e}{2}{0}{}{1.000}{}{0.00}
-E {116}{s}{s}{4}{0}{}{1.000}{}{0.00}
 
 R {9}{0}{<238>}{Gloomrest Town Square (se,e,n,s)}{<238>[ ]<088>}{A boring and empty room (Gloomrest Style)                                         }{Gloomrest}{}{townsquare}{}{1.000}{}
 E {1}{se}{se}{6}{0}{}{1.000}{}{0.00}
@@ -454,27 +453,28 @@ R {10}{0}{<278>}{Stairs of Light (e,w)}{<278>[ ]<088>}{A boring an empty room (G
 E {3}{w}{w}{8}{0}{}{1.000}{}{0.00}
 E {322}{e}{e}{2}{0}{}{1.000}{}{0.00}
 
-R {11}{0}{<278>}{Cathedral of Light (se,w,ne)}{<278>[ ]<088>}{A boring an empty room (Gloomrest Style) }{Gloomrest}{}{road}{}{1.000}{}
+R {11}{0}{<278>}{Cathedral of Light (cathedral,se,w,ne)}{<278>[ ]<088>}{A boring an empty room (Gloomrest Style) }{Gloomrest}{}{road}{}{1.000}{}
 E {161}{w}{w}{8}{0}{}{1.000}{}{0.00}
 E {12}{se}{se}{6}{0}{}{1.000}{}{0.00}
 E {13}{ne}{ne}{3}{0}{}{1.000}{}{0.00}
-E {165}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {690}{cathedral}{cathedral}{0}{0}{}{1.000}{}{0.00}
+E {165}{e}{cathedral}{2}{0}{}{1.000}{}{0.00}
 
-R {12}{0}{<238>}{Cathedral of Light Graveyard (e,nw)}{<238>. <178>+<088>}{A boring and empty room (Gloomrest Style)                                         }{Gloomrest}{}{graveyard}{}{1.000}{}
+R {12}{0}{<108>}{Entrance to the Catacombs (d,nw)}{<108>(v)<088>}{The ground before you is covered with immacutely maintained grass, split in the middle by a black stone path leading to a towering wall of stone on the far side. Set into the a wall of age-darkened stone stands a pair  of massive double doors, their surfaces are covered in intricate carvings showing imagery from the founding of Gloomrest, ships braving storm-lashed seas, the raising of the cathedral's spires, and solemn processions of priests and mourners guiding the honored dead below. Weather and time have softened some details, yet the craftsmanship remains striking, each figure and symbol framed by curling gothic motifs and runic inscriptions. Through the opened doorway stone steps lead downward, illuminated by burning lanterns set into nooks on the walls. }{Gloomrest}{}{crypt_entrance}{}{1.000}{}
 E {11}{nw}{nw}{9}{0}{}{1.000}{}{0.00}
-E {31}{e}{e}{2}{0}{}{1.000}{}{0.00}
-
-R {13}{0}{<108>}{Entrance to the Catacombs (sw,d)}{<108>(v)<088>}{The ground before you is covered with immacutely maintained grass, split in the middle by a black stone path leading to a towering wall of stone on the far side. Set into the a wall of age-darkened stone stands a pair  of massive double doors, their surfaces are covered in intricate carvings showing imagery from the founding of Gloomrest, ships braving storm-lashed seas, the raising of the cathedral's spires, and solemn processions of priests and mourners guiding the honored dead below. Weather and time have softened some details, yet the craftsmanship remains striking, each figure and symbol framed by curling gothic motifs and runic inscriptions. Through the opened doorway stone steps lead downward, illuminated by burning lanterns set into nooks on the walls. }{Gloomrest}{}{crypt_entrance}{}{1.000}{}
-E {11}{sw}{sw}{12}{0}{}{1.000}{}{0.00}
 E {14}{d}{d}{32}{0}{}{1.000}{}{0.00}
 
+R {13}{0}{<238>}{Cathedral of Light Graveyard (e,sw)}{<238>. <178>+<088>}{A boring an empty room (Gloomrest Style) }{Gloomrest}{graveyard}{graveyard}{}{1.000}{}
+E {11}{sw}{sw}{12}{0}{}{1.000}{}{0.00}
+E {31}{e}{e}{2}{0}{}{1.000}{}{0.00}
+
 R {14}{0}{<108>}{Catacombs Entrance (u,d,e,w,n,s)}{<108>[ ]<088>}{An enormous spiral staircase ascends from the darkness below upwards towards daylight and the catacomb entrance above. Oil lanterns set into the walls illuminate the larger chamber, revealing four tunnels leading deeper into the level. The unmistakable sound of rats can be heared echoing through the tunnels. }{Gloomrest Catacombs}{catacombs}{crypt}{}{1.000}{}
-E {13}{u}{u}{16}{0}{}{1.000}{}{0.00}
 E {15}{d}{d}{32}{0}{}{1.000}{}{0.00}
 E {16}{e}{e}{2}{0}{}{1.000}{}{0.00}
 E {17}{w}{w}{8}{0}{}{1.000}{}{0.00}
 E {18}{n}{n}{1}{0}{}{1.000}{}{0.00}
 E {19}{s}{s}{4}{0}{}{1.000}{}{0.00}
+E {12}{u}{u}{16}{0}{}{1.000}{}{0.00}
 
 R {15}{0}{<108>}{Gloomrest Catacombs (d,w,e,n,u,se,nw,s)}{<108>[ ]<088>}{An enormous spiral staircase ascends from the darkness below upwards towards daylight and the catacomb entrance above. Oil lanterns set into the walls illuminate the larger chamber, revealing four tunnels leading deeper into the level. Faint unnatural sounds can be heard echoing through the tunnels. }{Gloomrest Catacombs}{}{crypt}{}{1.000}{}
 E {14}{u}{u}{16}{0}{}{1.000}{}{0.00}
@@ -517,6 +517,7 @@ E {65}{e}{e}{2}{0}{}{1.000}{}{0.00}
 R {23}{0}{<278>}{Upper Main Street (w,e,n,s)}{<278>[ ]<088>}{A boring an empty room (Gloomrest Style) }{Gloomrest}{}{road}{}{1.000}{}
 E {4}{e}{e}{2}{0}{}{1.000}{}{0.00}
 E {325}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {734}{n}{n}{1}{0}{}{1.000}{}{0.00}
 
 R {24}{0}{<088>}{Gloomrest Town Square Shop (s)}{<088>[<128>$<088>]<088>}{}{Gloomrest}{shop}{shop}{}{1.000}{}
 E {9}{s}{s}{4}{0}{}{1.000}{}{0.00}
@@ -546,11 +547,11 @@ R {30}{0}{<108>}{Gloomrest Catacombs (w,e)}{<108>[ ]<088>}{Small alcoves branch 
 E {18}{w}{w}{8}{0}{}{1.000}{}{0.00}
 E {33}{e}{e}{2}{0}{}{1.000}{}{0.00}
 
-R {31}{0}{<238>}{Cathedral of Light Graveyard (e,w)}{<238>. <178>+<088>}{A boring and empty room (Gloomrest Style)                                         }{Gloomrest}{}{graveyard}{}{1.000}{}
-E {12}{w}{w}{8}{0}{}{1.000}{}{0.00}
+R {31}{0}{<238>}{Cathedral of Light Graveyard (e,w)}{<238>. <178>+<088>}{A boring an empty room (Gloomrest Style) }{Gloomrest}{}{graveyard}{}{1.000}{}
+E {13}{w}{w}{8}{0}{}{1.000}{}{0.00}
 E {32}{e}{e}{2}{0}{}{1.000}{}{0.00}
 
-R {32}{0}{<238>}{Cathedral of Light Graveyard (w)}{<238>. <178>+<088>}{The area at the far end of the graveyard is dominated by a large stone statue of death, seemingly at odds with the Cathedral's dedication to the light. The statue performs an important function for the living however, acting as a gateway for the prematurely departed to return to life should her favour be granted. Prayers made here will bind your soul to return to this place should it become severed from your body. Should it already be severed, you will return to your corpreal form.                                                              }{Gloomrest}{}{graveyard}{}{1.000}{}
+R {32}{0}{<238>}{Cathedral of Light Graveyard (w)}{<238>. <178>+<088>}{The area at the far end of the graveyard is dominated by a large stone statue of death, seemingly at odds with the Cathedral's dedication to the light. The statue performs an important function for the living however, acting as a gateway for the prematurely departed to return to life should her favour be granted. Prayers made here will bind your soul to return to this place should it become severed from your body. Should it already be severed, you will return to your corpreal form. }{Gloomrest}{hekhia}{graveyard}{}{1.000}{}
 E {31}{w}{w}{8}{0}{}{1.000}{}{0.00}
 
 R {33}{0}{<108>}{Gloomrest Catacombs (w,e)}{<108>[ ]<088>}{In places the corridors widen into great burial halls where dozens of stone coffins rest upon raised platforms. Faded carvings decorate the lids-family crests, prayers, and symbols of forgotten guilds-etched into the dark limestone long ago.                                                                        }{Gloomrest Catacombs}{}{crypt}{}{1.000}{}
@@ -894,8 +895,8 @@ R {115}{0}{}{Blackspire (e,n)}{ }{A worn stone road leads around the base of the
 E {364}{e}{e}{2}{0}{}{1.000}{}{0.00}
 E {371}{n}{n}{1}{0}{}{1.000}{}{0.00}
 
-R {116}{0}{}{Hall of the Ironbound Compact (n)}{ }{The hall of the Ironbound Compact is a large ancient chamber made from stone that has survived the test of time. }{Gloomrest}{ironbound}{}{}{1.000}{}
-E {8}{n}{n}{1}{0}{}{1.000}{}{0.00}
+R {116}{0}{<238>}{Southern Warehouses (w)}{W}{A boring an empty room (Gloomrest Style) }{Gloomrest}{}{inn}{}{1.000}{}
+E {149}{w}{w}{8}{0}{}{1.000}{}{0.00}
 
 R {117}{0}{<278>}{Main Street (w,e,s,n)}{<278>[ ]<088>}{A boring an empty room (Gloomrest Style) }{Gloomrest}{}{road}{}{1.000}{}
 E {113}{e}{e}{2}{0}{}{1.000}{}{0.00}
@@ -935,10 +936,11 @@ R {125}{0}{<278>}{High Street (s,n)}{<278>[ ]<088>}{A boring an empty room (Gloo
 E {326}{s}{s}{4}{0}{}{1.000}{}{0.00}
 E {126}{n}{n}{1}{0}{}{1.000}{}{0.00}
 
-R {126}{0}{<168>}{North Gate (s)}{<168>[<278>?<168>]<088>}{A boring an empty room (Gloomrest Style) }{Gloomrest}{north_gate}{areaexit}{}{1.000}{}
+R {126}{0}{<168>}{North Gate (s)}{G}{A boring an empty room (Gloomrest Style) }{Gloomrest}{north_gate}{areaexit}{}{1.000}{}
 E {125}{s}{s}{4}{0}{}{1.000}{}{0.00}
+E {669}{n}{n}{1}{0}{}{1.000}{}{0.00}
 
-R {127}{0}{<228>}{Gloomrest Park (sw,w,s)}{<228>{ }<088>}{A boring and empty room (Gloomrest Style) }{Gloomrest}{}{park}{}{1.000}{}
+R {127}{0}{<268>}{Gloomrest Park (sw,w,s)}{<268>{<178>+<268>}<088>}{A boring and empty room (Gloomrest Style) }{Gloomrest}{}{shrine}{}{1.000}{}
 E {111}{w}{w}{8}{0}{}{1.000}{}{0.00}
 E {130}{sw}{sw}{12}{0}{}{1.000}{}{0.00}
 E {128}{s}{s}{4}{0}{}{1.000}{}{0.00}
@@ -1032,9 +1034,10 @@ E {140}{s}{s}{4}{0}{}{1.000}{}{0.00}
 E {145}{e}{e}{2}{0}{}{1.000}{}{0.00}
 E {146}{n}{n}{1}{0}{}{1.000}{}{0.00}
 
-R {143}{0}{<238>}{South Docks (s,n)}{<238>|||<088>}{A boring and empty room (Gloomrest Style) }{Gloomrest}{}{docks}{}{1.000}{}
+R {143}{0}{<238>}{South Docks (s,n)}{<238>|||<088>}{A boring an empty room (Gloomrest Style) }{Gloomrest}{}{docks}{}{1.000}{}
 E {140}{n}{n}{1}{0}{}{1.000}{}{0.00}
 E {148}{s}{s}{4}{0}{}{1.000}{}{0.00}
+E {557}{e}{e}{2}{0}{}{1.000}{}{0.00}
 
 R {144}{0}{<238>}{Gloomrest Wharf (e)}{<238>|||<088>}{A boring and empty room (Gloomrest Style) }{Gloomrest}{wharf}{docks}{}{1.000}{}
 E {141}{e}{e}{2}{0}{}{1.000}{}{0.00}
@@ -1047,16 +1050,18 @@ E {142}{s}{s}{4}{0}{}{1.000}{}{0.00}
 E {147}{e}{e}{2}{0}{}{1.000}{}{0.00}
 E {380}{n}{n}{1}{0}{}{1.000}{}{0.00}
 
-R {147}{0}{<278>}{Gloomrest Arena (w)}{<278>[ ]<088>}{Type 'challenge [level 1-50]' to summon a monster to fight. Type 'geteq <level 1-50> <quality 0-5>' to get a set of equipment to fight with. Type 'clear <all/mobs/items>' to clear the room of monsters and/or items. }{Gloomrest}{arena}{road}{}{1.000}{}
+R {147}{0}{<238>}{Gloomrest Arena (w)}{W}{A boring an empty room (Gloomrest Style) }{Gloomrest}{arena}{inn}{}{1.000}{}
 E {146}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {661}{e}{e}{2}{0}{}{1.000}{}{0.00}
 
-R {148}{0}{<238>}{South Docks (e,n)}{<238>|||<088>}{A boring and empty room (Gloomrest Style) }{Gloomrest}{}{docks}{}{1.000}{}
+R {148}{0}{<238>}{South Docks (e,n)}{<238>|||<088>}{A boring an empty room (Gloomrest Style) }{Gloomrest}{}{docks}{}{1.000}{}
 E {143}{n}{n}{1}{0}{}{1.000}{}{0.00}
 E {149}{e}{e}{2}{0}{}{1.000}{}{0.00}
 E {379}{s}{s}{4}{0}{}{1.000}{}{0.00}
 
-R {149}{0}{<238>}{The Shady Virgin (w)}{<238>[I]<088>}{}{Gloomrest}{virgin}{inn}{}{1.000}{}
+R {149}{0}{<238>}{The Shady Virgin (w)}{W}{A boring an empty room (Gloomrest Style) }{Gloomrest}{}{inn}{}{1.000}{}
 E {148}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {116}{e}{e}{2}{0}{}{1.000}{}{0.00}
 
 R {150}{0}{<278>}{High Street (n,s)}{<278>[ ]<088>}{A boring an empty room (Gloomrest Style) }{Gloomrest}{}{road}{}{1.000}{}
 E {2}{n}{n}{1}{0}{}{1.000}{}{0.00}
@@ -1081,10 +1086,12 @@ E {369}{e}{e}{2}{0}{}{1.000}{}{0.00}
 R {154}{0}{<278>}{High Street (n,s)}{<278>[ ]<088>}{A boring an empty room (Gloomrest Style) }{Gloomrest}{}{road}{}{1.000}{}
 E {153}{n}{n}{1}{0}{}{1.000}{}{0.00}
 E {155}{s}{s}{4}{0}{}{1.000}{}{0.00}
-E {442}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {442}{e}{barracks}{2}{0}{}{1.000}{}{0.00}
+E {443}{barracks}{barracks}{0}{0}{}{1.000}{}{0.00}
 
-R {155}{0}{<168>}{South Gate (n)}{<168>[<278>?<168>]<088>}{A boring an empty room (Gloomrest Style) }{Gloomrest}{south_gate}{areaexit}{}{1.000}{}
+R {155}{0}{<168>}{South Gate (n)}{G}{A boring an empty room (Gloomrest Style) }{Gloomrest}{south_gate}{areaexit}{}{1.000}{}
 E {154}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {688}{s}{s}{4}{0}{}{1.000}{}{0.00}
 
 R {156}{0}{}{Shady Lane (w,e)}{ }{A boring an empty room (Gloomrest Style) }{Gloomrest}{}{}{}{1.000}{}
 E {152}{e}{e}{2}{0}{}{1.000}{}{0.00}
@@ -1123,11 +1130,12 @@ E {383}{e}{e}{2}{0}{}{1.000}{}{0.00}
 E {162}{s}{s}{4}{0}{}{1.000}{}{0.00}
 E {340}{n}{n}{1}{0}{}{1.000}{}{0.00}
 
-R {164}{0}{<278>}{Market Street (n)}{<278>[ ]<088>}{A boring and empty room (Gloomrest Style) }{Gloomrest}{}{road}{}{1.000}{}
+R {164}{0}{<278>}{Market Street (n)}{<278>[ ]<088>}{A boring an empty room (Gloomrest Style) }{Gloomrest}{}{road}{}{1.000}{}
 E {138}{n}{n}{1}{0}{}{1.000}{}{0.00}
 E {376}{s}{s}{4}{0}{}{1.000}{}{0.00}
+E {732}{e}{e}{2}{0}{}{1.000}{}{0.00}
 
-R {165}{0}{<178>}{Cathedral of Light (w)}{<178>[^]<088>}{A boring and empty room (Gloomrest Style) }{Gloomrest}{col}{cathedral}{}{1.000}{}
+R {165}{0}{<178>}{Cathedral of Light (w)}{<178>[^]<088>}{A boring and empty room (Gloomrest Style) }{Gloomrest}{col}{cathedral}{}{10.000}{}
 E {11}{w}{w}{8}{0}{}{1.000}{}{0.00}
 
 R {166}{0}{<108>}{Gloomrest Catacombs (nw,se)}{<108>[ ]<088>}{Long, shadowed hallways run in careful lines through the rock, where niches line the walls from floor to ceiling, each holding weathered sarcophagi or the quiet remains of the city's long-dead inhabitants. }{Gloomrest Catacombs}{}{crypt}{}{1.000}{}
@@ -1763,7 +1771,8 @@ E {353}{s}{s}{4}{0}{}{1.000}{}{0.00}
 R {320}{0}{}{Upper Main Street (w,e,s)}{ }{A boring an empty room (Gloomrest Style) }{Gloomrest}{}{}{}{1.000}{}
 E {330}{e}{e}{2}{0}{}{1.000}{}{0.00}
 E {321}{w}{w}{8}{0}{}{1.000}{}{0.00}
-E {427}{s}{s}{4}{0}{}{1.000}{}{0.00}
+E {427}{s}{inn}{4}{0}{}{1.000}{}{0.00}
+E {354}{inn}{inn}{0}{0}{}{1.000}{}{0.00}
 
 R {321}{0}{}{Upper Main Street & Spireview Street (w,e,n)}{ }{A boring an empty room (Gloomrest Style) }{Gloomrest}{}{}{}{1.000}{}
 E {322}{w}{w}{8}{0}{}{1.000}{}{0.00}
@@ -1774,17 +1783,18 @@ R {322}{0}{}{Upper Main Street (e,w)}{ }{A boring an empty room (Gloomrest Style
 E {10}{w}{w}{8}{0}{}{1.000}{}{0.00}
 E {321}{e}{e}{2}{0}{}{1.000}{}{0.00}
 
-R {323}{0}{}{}{ }{}{}{}{}{}{1.000}{}
+R {323}{0}{}{Lower Main Street (e,w)}{ }{A boring an empty room (Gloomrest Style) }{Gloomrest}{}{}{}{1.000}{}
 E {137}{w}{w}{8}{0}{}{1.000}{}{0.00}
 E {134}{e}{e}{2}{0}{}{1.000}{}{0.00}
 
-R {324}{0}{}{}{ }{}{}{}{}{}{1.000}{}
+R {324}{0}{}{Lower Main Street & Market Street (e,w,n,s)}{ }{A boring an empty room (Gloomrest Style) }{Gloomrest}{}{}{}{1.000}{}
 E {117}{e}{e}{2}{0}{}{1.000}{}{0.00}
 E {134}{w}{w}{8}{0}{}{1.000}{}{0.00}
 
 R {325}{0}{}{Lower Main Street (w,e)}{ }{A boring an empty room (Gloomrest Style) }{Gloomrest}{}{}{}{1.000}{}
 E {113}{w}{w}{8}{0}{}{1.000}{}{0.00}
 E {23}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {733}{n}{n}{1}{0}{}{1.000}{}{0.00}
 
 R {326}{0}{}{High Street (s,n)}{ }{A boring an empty room (Gloomrest Style) }{Gloomrest}{}{}{}{1.000}{}
 E {125}{n}{n}{1}{0}{}{1.000}{}{0.00}
@@ -1880,6 +1890,7 @@ E {347}{e}{e}{2}{0}{}{1.000}{}{0.00}
 R {347}{0}{}{The Strand & Light's Way (s,w)}{ }{A boring an empty room (Gloomrest Style) }{Gloomrest}{}{}{}{1.000}{}
 E {346}{w}{w}{8}{0}{}{1.000}{}{0.00}
 E {348}{s}{s}{4}{0}{}{1.000}{}{0.00}
+E {722}{e}{e}{2}{0}{}{1.000}{}{0.00}
 
 R {348}{0}{}{Light's Way (s,n)}{ }{A boring an empty room (Gloomrest Style) }{Gloomrest}{}{}{}{1.000}{}
 E {347}{n}{n}{1}{0}{}{1.000}{}{0.00}
@@ -1983,6 +1994,8 @@ R {371}{0}{}{Blackspire (s,w)}{ }{A worn stone road leads around the base of the
 E {128}{w}{w}{8}{0}{}{1.000}{}{0.00}
 E {115}{s}{s}{4}{0}{}{1.000}{}{0.00}
 E {135}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {558}{e}{enter}{2}{0}{}{1.000}{}{0.00}
+E {559}{enter}{enter}{0}{0}{}{1.000}{}{0.00}
 
 R {372}{0}{}{North Stables (w)}{S}{A boring an empty room (Gloomrest Style) }{Gloomrest}{nstables}{}{}{1.000}{}
 E {326}{w}{w}{8}{0}{}{1.000}{}{0.00}
@@ -2069,7 +2082,7 @@ E {139}{w}{w}{8}{0}{}{1.000}{}{0.00}
 R {392}{0}{<088>}{Gloomrest Armoury (e)}{<088>[<128>$<088>]<088>}{The interior of the armourer's shop is dim but warm, lit by a row of oil lamps that cast a steady amber glow across the room. The air smells of worked metal, leather, and a faint trace of coal smoke drifting in from the forge at the rear. Along the walls, heavy wooden racks display an assortment of armour pieces - polished breastplates, dented pauldrons awaiting repair, and neatly hung suits of chainmail that glimmer softly in the light. Each piece bears the marks of use or craftsmanship, some etched with simple sigils, others plain but sturdy. }{Gloomrest}{}{shop}{}{1.000}{}
 E {139}{e}{e}{2}{0}{}{1.000}{}{0.00}
 
-R {393}{0}{<088>}{Gloomrest Leatherworker (w)}{<088>[<128>$<088>]<088>}{A boring an empty room (Gloomrest Style) }{Gloomrest}{}{shop}{}{1.000}{}
+R {393}{0}{<088>}{Gloomrest Leatherworker (w)}{<088>[<128>$<088>]<088>}{A boring an empty room (Gloomrest Style) }{Gloomrest}{leatherworker}{shop}{}{1.000}{}
 E {138}{w}{w}{8}{0}{}{1.000}{}{0.00}
 
 R {394}{0}{<088>}{Gloomrest Tailor (e)}{<088>[<128>$<088>]<088>}{A boring an empty room (Gloomrest Style) }{Gloomrest}{}{shop}{}{1.000}{}
@@ -2095,6 +2108,7 @@ E {401}{s}{s}{4}{0}{}{1.000}{}{0.00}
 
 R {399}{0}{<108>}{Narrow Laneway (w)}{<108>[ ]<088>}{The lanways here are narrow and dark, dimly lit by oil lanterns hung on the walls of the two-story timber buildings. The cobblestone ground is uneven and treacherous. }{Gloomrest}{}{dark}{}{1.000}{}
 E {397}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {556}{e}{e}{2}{0}{}{1.000}{}{0.00}
 
 R {400}{0}{<108>}{Narrow Laneway (e,s,n)}{<108>[ ]<088>}{The lanways here are narrow and dark, dimly lit by oil lanterns hung on the walls of the two-story timber buildings. The cobblestone ground is uneven and treacherous. }{Gloomrest}{}{dark}{}{1.000}{}
 E {397}{n}{n}{1}{0}{}{1.000}{}{0.00}
@@ -2214,7 +2228,7 @@ E {433}{s}{s}{4}{0}{}{1.000}{}{0.00}
 E {437}{e}{e}{2}{0}{}{1.000}{}{0.00}
 E {429}{w}{w}{8}{0}{}{1.000}{}{0.00}
 
-R {427}{0}{<238>}{}{<238>[I]<088>}{}{}{spire_inn}{inn}{}{1.000}{}
+R {427}{0}{<238>}{}{<238>[I]<088>}{}{}{}{inn}{}{10.000}{}
 E {320}{n}{n}{1}{0}{}{1.000}{}{0.00}
 
 R {428}{0}{}{Spire Inn Bar (s,e)}{B}{}{Gloomrest}{}{}{}{1.000}{}
@@ -2281,22 +2295,22 @@ E {435}{d}{d}{32}{0}{}{1.000}{}{0.00}
 E {515}{u}{u}{16}{0}{}{1.000}{}{0.00}
 E {516}{n}{n}{1}{0}{}{1.000}{}{0.00}
 
-R {441}{0}{}{Spire Inn Undercroft (w,e,u)}{ }{The Inn's undercroft is an enourmous vaulted space, made from the same dark granite as the majority of the city. Oil lanterns burn at regular intervals providing just enough light to see by. Rows and rows of tiered shelving hold various supplies for the Inn's kitchen and bars. }{Gloomrest}{}{}{}{1.000}{}
+R {441}{0}{}{Spire Inn Undercroft (w,e,u)}{ }{The Inn's undercroft is an enourmous vaulted space, made from the same dark granite as the majority of the city. Oil lanterns burn at regular intervals providing just enough light to see by. Rows and rows of tiered shelving hold various supplies for the Inn's kitchen and bars. }{Gloomrest}{spire_undercroft}{}{}{1.000}{}
 E {435}{u}{u}{16}{0}{}{1.000}{}{0.00}
 E {454}{w}{w}{8}{0}{}{1.000}{}{0.00}
 E {455}{e}{e}{2}{0}{}{1.000}{}{0.00}
 E {456}{s}{s}{4}{0}{}{1.000}{}{0.00}
 
-R {442}{0}{}{}{G}{}{}{}{}{}{1.000}{}
+R {442}{0}{}{}{G}{}{}{}{}{}{10.000}{}
 E {154}{w}{w}{8}{0}{}{1.000}{}{0.00}
 
-R {443}{0}{}{room_short}{ }{Tharog's workroom long desc. }{Gloomrest}{}{}{}{1.000}{}
+R {443}{0}{<168>}{room_short}{<168>[<278>?<168>]<088>}{Tharog's workroom long desc. }{Gloomrest}{}{areaexit}{}{1.000}{}
 E {154}{out}{out}{0}{0}{}{1.000}{}{0.00}
 E {444}{e}{e}{2}{0}{}{1.000}{}{0.00}
 E {445}{n}{n}{1}{0}{}{1.000}{}{0.00}
 E {446}{s}{s}{4}{0}{}{1.000}{}{0.00}
 
-R {444}{0}{}{City Watch Administration (w,u)}{ }{The office is large and neatly. }{Gloomrest}{}{}{}{1.000}{}
+R {444}{0}{<238>}{City Watch Administration (w,u)}{<238>[ ]<088>}{The office is large and neatly. }{Gloomrest}{}{office}{}{1.000}{}
 E {443}{w}{w}{8}{0}{}{1.000}{}{0.00}
 E {450}{u}{u}{16}{0}{}{1.000}{}{0.00}
 
@@ -2307,26 +2321,26 @@ E {447}{e}{e}{2}{0}{}{1.000}{}{0.00}
 R {446}{0}{}{Gloomrest Prison (d,n)}{ }{The office is large and neatly. }{Gloomrest}{}{}{}{1.000}{}
 E {443}{n}{n}{1}{0}{}{1.000}{}{0.00}
 
-R {447}{0}{}{City Watch Armoury (u,w)}{ }{The armoury sits just inside the main doors, behind a heavy oak gate banded with iron. The room is low and cold, its vaulted stone ceiling blackened by generations of lamp smoke. Racks of spears and halberds line the walls in tidy rows, their shafts worn smooth and dark where countless hands have gripped them. Swords hang from pegs above, and crossbows rest on long wooden benches, some with strings slackened to spare the wood. The air smells of oiled steel, old leather and damp stone. In one corner, a grindstone sits beside a barrel of rags and tallow, and the floor around it is polished by years of sharpening. A battered ledger hangs from a chain by the door, where every blade and bolt must be signed in and out. }{Gloomrest}{}{}{}{1.000}{}
+R {447}{0}{<238>}{City Watch Armoury (u,w)}{<238>[ ]<088>}{The armoury sits just inside the main doors, behind a heavy oak gate banded with iron. The room is low and cold, its vaulted stone ceiling blackened by generations of lamp smoke. Racks of spears and halberds line the walls in tidy rows, their shafts worn smooth and dark where countless hands have gripped them. Swords hang from pegs above, and crossbows rest on long wooden benches, some with strings slackened to spare the wood. The air smells of oiled steel, old leather and damp stone. In one corner, a grindstone sits beside a barrel of rags and tallow, and the floor around it is polished by years of sharpening. A battered ledger hangs from a chain by the door, where every blade and bolt must be signed in and out. }{Gloomrest}{}{office}{}{1.000}{}
 E {445}{w}{w}{8}{0}{}{1.000}{}{0.00}
 E {449}{u}{u}{16}{0}{}{1.000}{}{0.00}
 E {533}{out}{out}{0}{0}{}{1.000}{}{0.00}
 
 R {448}{0}{}{City Watch Barracks (d)}{ }{The office is large and neatly. }{Gloomrest}{}{}{}{1.000}{}
 
-R {449}{0}{}{City Watch Mess Hall (u,d)}{ }{The mess hall is a long, low room warmed by a wide hearth at one end, where a great iron pot hangs permanently over the coals. Long trestle tables, scarred with knife marks and carved initials, run down the centre, flanked by benches worn to a shine. Thick stone walls swallow most of the street noise, so the room is filled instead with clattering bowls, rough laughter and the steady murmur of off-duty watchmen. Smoke gathers in the rafters, and the smell of onions, stewed meat and fresh bread hangs over everything. Narrow windows let in thin slants of daylight, and by evening the room glows amber from lanterns and firelight. Near the hearth, a chalkboard lists the duty rotations, smudged and rewritten more often than anyone can count. }{Gloomrest}{}{}{}{1.000}{}
+R {449}{0}{<238>}{City Watch Mess Hall (u,d)}{<238>[ ]<088>}{The mess hall is a long, low room warmed by a wide hearth at one end, where a great iron pot hangs permanently over the coals. Long trestle tables, scarred with knife marks and carved initials, run down the centre, flanked by benches worn to a shine. Thick stone walls swallow most of the street noise, so the room is filled instead with clattering bowls, rough laughter and the steady murmur of off-duty watchmen. Smoke gathers in the rafters, and the smell of onions, stewed meat and fresh bread hangs over everything. Narrow windows let in thin slants of daylight, and by evening the room glows amber from lanterns and firelight. Near the hearth, a chalkboard lists the duty rotations, smudged and rewritten more often than anyone can count. }{Gloomrest}{}{office}{}{1.000}{}
 E {447}{d}{d}{32}{0}{}{1.000}{}{0.00}
 E {534}{u}{u}{16}{0}{}{1.000}{}{0.00}
 E {535}{out}{out}{0}{0}{}{1.000}{}{0.00}
 
-R {450}{0}{}{City Watch Commander's Office (d)}{ }{The office is large and neatly. }{Gloomrest}{}{}{}{1.000}{}
+R {450}{0}{<238>}{City Watch Commander's Office (d)}{<238>[ ]<088>}{The office is large and neatly. }{Gloomrest}{thorne}{office}{}{1.000}{}
 E {444}{d}{d}{32}{0}{}{1.000}{}{0.00}
 
 R {451}{0}{}{City Hall (out)}{H}{City Hall. }{Gloomrest}{}{}{}{1.000}{}
 E {6}{s}{s}{4}{0}{}{1.000}{}{0.00}
 E {452}{out}{out}{0}{0}{}{1.000}{}{0.00}
 
-R {452}{0}{}{City Hall (out)}{ }{Tharog's workroom long desc. }{Gloomrest}{}{}{}{1.000}{}
+R {452}{0}{}{City Hall (out)}{ }{Tharog's workroom long desc. }{Gloomrest}{clerk}{}{}{1.000}{}
 E {453}{enter}{enter}{0}{0}{}{1.000}{}{0.00}
 E {6}{out}{out}{0}{0}{}{1.000}{}{0.00}
 
@@ -2691,7 +2705,7 @@ E {528}{s}{s}{4}{0}{}{1.000}{}{0.00}
 
 R {533}{0}{<118>}{}{ }{}{}{}{}{}{1.000}{}
 
-R {534}{0}{}{City Watch Barracks (d)}{ }{The top floor runs the length of the building beneath a steep timber roof, its beams dark with age. Narrow cots line both walls, each with a plain wool blanket and a small wooden chest at its foot for the owner's few belongings. Some men have hung charms, letters or scraps of cloth above their beds, the only touches of personal comfort in the room. The warmth of the hearth below rises through the floorboards, making this the one cosy place in the building, though the air is thick with the smells of wool, sweat and candle wax. Small arched windows overlook the rooftops of the south city, and at night the distant sounds of the streets drift in. At the far end, a few partitioned alcoves with proper doors serve as the officers' quarters, giving the sergeants a little privacy and a view of the stairs. }{Gloomrest}{}{}{}{1.000}{}
+R {534}{0}{<238>}{City Watch Barracks (d)}{<238>[ ]<088>}{The top floor runs the length of the building beneath a steep timber roof, its beams dark with age. Narrow cots line both walls, each with a plain wool blanket and a small wooden chest at its foot for the owner's few belongings. Some men have hung charms, letters or scraps of cloth above their beds, the only touches of personal comfort in the room. The warmth of the hearth below rises through the floorboards, making this the one cosy place in the building, though the air is thick with the smells of wool, sweat and candle wax. Small arched windows overlook the rooftops of the south city, and at night the distant sounds of the streets drift in. At the far end, a few partitioned alcoves with proper doors serve as the officers' quarters, giving the sergeants a little privacy and a view of the stairs. }{Gloomrest}{}{office}{}{1.000}{}
 E {449}{d}{d}{32}{0}{}{1.000}{}{0.00}
 E {536}{out}{out}{0}{0}{}{1.000}{}{0.00}
 
@@ -2721,7 +2735,7 @@ R {541}{0}{<238>}{The Hollow (s,w)}{<238>(<148>~<238>)<088>}{An enormous cavern 
 E {539}{s}{s}{4}{0}{}{1.000}{}{0.00}
 E {542}{w}{w}{8}{0}{}{1.000}{}{0.00}
 
-R {542}{0}{<108>}{The Hollow (e,w,s)}{<108>[ ]<088>}{The cavern stretches away beneath the city, its immense vaulted ceiling lost in shadow above. The rough stone floor has been levelled in places, though natural outcrops and scattered pillars break up the space, forming smaller, sheltered areas. Magical lanterns hang from the walls and rocky formations, casting a muted glow across the cavern. Voices drift through the vast space, mingling with the faint, constant trickle of water somewhere in the darkness. Despite its natural origins, signs of habitation are everywhere, suggesting this place has long served as a refuge from the world above. }{Gloomrest}{}{dark}{}{1.000}{}
+R {542}{0}{<268>}{The Hollow (e,w,s)}{<268>{<178>+<268>}<088>}{The cavern stretches away beneath the city, its immense vaulted ceiling lost in shadow above. The rough stone floor has been levelled in places, though natural outcrops and scattered pillars break up the space, forming smaller, sheltered areas. Magical lanterns hang from the walls and rocky formations, casting a muted glow across the cavern. Voices drift through the vast space, mingling with the faint, constant trickle of water somewhere in the darkness. Despite its natural origins, signs of habitation are everywhere, suggesting this place has long served as a refuge from the world above. }{Gloomrest}{vashkira}{shrine}{}{1.000}{}
 E {541}{e}{e}{2}{0}{}{1.000}{}{0.00}
 E {543}{w}{w}{8}{0}{}{1.000}{}{0.00}
 E {538}{s}{s}{4}{0}{}{1.000}{}{0.00}
@@ -2776,3 +2790,952 @@ E {549}{w}{w}{8}{0}{}{1.000}{}{0.00}
 
 R {555}{0}{<108>}{The Hollow (n)}{<108>[ ]<088>}{The cavern stretches away beneath the city, its immense vaulted ceiling lost in shadow above. The rough stone floor has been levelled in places, though natural outcrops and scattered pillars break up the space, forming smaller, sheltered areas. Magical lanterns hang from the walls and rocky formations, casting a muted glow across the cavern. Voices drift through the vast space, mingling with the faint, constant trickle of water somewhere in the darkness. Despite its natural origins, signs of habitation are everywhere, suggesting this place has long served as a refuge from the world above. }{Gloomrest}{}{dark}{}{1.000}{}
 E {549}{n}{n}{1}{0}{}{1.000}{}{0.00}
+
+R {556}{0}{<238>}{The Shady Virgin (w)}{<238>[I]<088>}{}{Gloomrest}{virgin}{inn}{}{1.000}{}
+E {399}{w}{w}{8}{0}{}{1.000}{}{0.00}
+
+R {557}{0}{}{Dockmaster Office (w)}{ }{The office of the dockmaster, filled with ledgers, maps, and the tools of port management. The scent of ink and parchment lingers in the air. }{Gloomrest}{}{}{}{1.000}{}
+E {143}{w}{w}{8}{0}{}{1.000}{}{0.00}
+
+R {558}{0}{<238>}{Blackspire}{<238>] [<088>}{}{Gloomrest}{blackspire}{tower}{}{10.000}{}
+E {371}{w}{w}{8}{0}{}{1.000}{}{0.00}
+
+R {559}{0}{<258>}{Blackspire (portal)}{<258>(<158>P<258>)<088>}{An immense octagonal hall stretches out before you, its dark stone walls rising high into a vaulted ceiling far above. The vast chamber is evenly illuminated by an unseen source, casting a muted light across the smooth stone blocks beneath your feet. Four enormous pillars of dark stone dominate the hall, their imposing surfaces adorned with intricate runes that glow faintly green, lending the chamber an unsettling, otherworldly presence. At the very centre of the hall stand two great portals, their shimmering surfaces revealing glimpses of the places beyond. One opens onto the exterior of the tower, offering a view of the world from which you entered, while the other provides passage to some distant part of the Blackspire. Despite the sheer scale of the chamber, an unnatural stillness hangs in the air, as though the tower itself is quietly watching those who enter. }{Blackspire}{blackspire}{portal}{}{1.000}{}
+E {371}{portal}{portal}{0}{0}{}{1.000}{}{0.00}
+E {560}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {561}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {562}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {563}{s}{s}{4}{0}{}{1.000}{}{0.00}
+
+R {560}{0}{}{Blackspire Hall (e,w,n,s)}{ }{The enormous octagonal hall is fashioned entirely from dark stone, with smooth flagstones covering the floor and immense pillars reaching towards a distant vaulted ceiling. Faintly glowing green runes trace intricate patterns across the pillars, their soft radiance contrasting with the otherwise subdued surroundings. An even light fills the chamber, though no lamps, windows or other apparent sources can be found. There is something distinctly unnatural about the place, as though its very construction follows principles far removed from the ordinary world. }{Blackspire}{}{}{}{1.000}{}
+E {559}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {564}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {565}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {566}{s}{s}{4}{0}{}{1.000}{}{0.00}
+
+R {561}{0}{}{Blackspire Hall (e,w,n,s)}{ }{An immense octagonal hall of dark stone stretches beneath a soaring vaulted ceiling. The vast chamber is evenly illuminated by an unseen source, casting a soft, muted light across the smooth stone blocks that pave the floor. Four enormous pillars dominate the hall, their imposing surfaces adorned with intricate runes that glow with a faint green light. The dark stonework and unusual illumination lend the chamber an air of ancient mystery, while the sheer scale of the architecture speaks to the extraordinary purpose for which the Blackspire was built. }{Blackspire}{}{}{}{1.000}{}
+E {559}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {639}{s}{s}{4}{0}{}{1.000}{}{0.00}
+E {663}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {644}{e}{e}{2}{0}{}{1.000}{}{0.00}
+
+R {562}{0}{}{Blackspire (e,w,n,portal,s)}{ }{An immense octagonal hall stretches out before you, its dark stone walls rising high into a vaulted ceiling far above. The vast chamber is evenly illuminated by an unseen source, casting a muted light across the smooth stone blocks beneath your feet. Four enormous pillars of dark stone dominate the hall, their imposing surfaces adorned with intricate runes that glow faintly green, lending the chamber an unsettling, otherworldly presence. At the very centre of the hall stand two great portals, their shimmering surfaces revealing glimpses of the places beyond. One opens onto the exterior of the tower, offering a view of the world from which you entered, while the other provides passage to some distant part of the Blackspire. Despite the sheer scale of the chamber, an unnatural stillness hangs in the air, as though the tower itself is quietly watching those who enter. }{Blackspire}{}{}{}{1.000}{}
+E {559}{s}{s}{4}{0}{}{1.000}{}{0.00}
+E {565}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {663}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {664}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {665}{portal}{portal}{0}{0}{}{1.000}{}{0.00}
+
+R {563}{0}{}{Blackspire Hall (e,w,n,s)}{ }{An immense octagonal hall of dark stone stretches beneath a soaring vaulted ceiling. The vast chamber is evenly illuminated by an unseen source, casting a soft, muted light across the smooth stone blocks that pave the floor. Four enormous pillars dominate the hall, their imposing surfaces adorned with intricate runes that glow with a faint green light. The dark stonework and unusual illumination lend the chamber an air of ancient mystery, while the sheer scale of the architecture speaks to the extraordinary purpose for which the Blackspire was built. }{Blackspire}{}{}{}{1.000}{}
+E {559}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {566}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {639}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {640}{s}{s}{4}{0}{}{1.000}{}{0.00}
+
+R {564}{0}{}{Blackspire Hall (e,w,n,s)}{ }{A colossal octagonal chamber of dark stone rises beneath an immense vaulted ceiling, its vast interior bathed in a steady, unexplained light. Four towering pillars stand prominently within the hall, their dark surfaces etched with elaborate runes that shimmer with a subdued green glow. Smooth blocks of dark stone form the floor, their carefully fitted surfaces adding to the austere grandeur of the architecture. Everything within the chamber seems to have been constructed on a scale far beyond ordinary purpose, giving the hall a distinctly imposing presence. }{Blackspire}{}{}{}{1.000}{}
+E {560}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {567}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {568}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {569}{s}{s}{4}{0}{}{1.000}{}{0.00}
+
+R {565}{0}{}{Blackspire Hall (e,w,n,s)}{ }{A colossal octagonal chamber of dark stone rises beneath an immense vaulted ceiling, its vast interior bathed in a steady, unexplained light. Four towering pillars stand prominently within the hall, their dark surfaces etched with elaborate runes that shimmer with a subdued green glow. Smooth blocks of dark stone form the floor, their carefully fitted surfaces adding to the austere grandeur of the architecture. Everything within the chamber seems to have been constructed on a scale far beyond ordinary purpose, giving the hall a distinctly imposing presence. }{Blackspire}{}{}{}{1.000}{}
+E {560}{s}{s}{4}{0}{}{1.000}{}{0.00}
+E {568}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {562}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {662}{n}{n}{1}{0}{}{1.000}{}{0.00}
+
+R {566}{0}{}{Blackspire Hall (e,w,n,s)}{ }{The enormous octagonal hall is fashioned entirely from dark stone, with smooth flagstones covering the floor and immense pillars reaching towards a distant vaulted ceiling. Faintly glowing green runes trace intricate patterns across the pillars, their soft radiance contrasting with the otherwise subdued surroundings. An even light fills the chamber, though no lamps, windows or other apparent sources can be found. There is something distinctly unnatural about the place, as though its very construction follows principles far removed from the ordinary world. }{Blackspire}{}{}{}{1.000}{}
+E {560}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {569}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {563}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {638}{s}{s}{4}{0}{}{1.000}{}{0.00}
+
+R {567}{0}{}{Blackspire Hall (e,w,n,s)}{ }{A colossal octagonal chamber of dark stone rises beneath an immense vaulted ceiling, its vast interior bathed in a steady, unexplained light. Four towering pillars stand prominently within the hall, their dark surfaces etched with elaborate runes that shimmer with a subdued green glow. Smooth blocks of dark stone form the floor, their carefully fitted surfaces adding to the austere grandeur of the architecture. Everything within the chamber seems to have been constructed on a scale far beyond ordinary purpose, giving the hall a distinctly imposing presence. }{Blackspire}{}{}{}{1.000}{}
+E {564}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {570}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {571}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {572}{s}{s}{4}{0}{}{1.000}{}{0.00}
+
+R {568}{0}{}{Blackspire Hall (e,w,n,s)}{ }{A colossal octagonal chamber of dark stone rises beneath an immense vaulted ceiling, its vast interior bathed in a steady, unexplained light. Four towering pillars stand prominently within the hall, their dark surfaces etched with elaborate runes that shimmer with a subdued green glow. Smooth blocks of dark stone form the floor, their carefully fitted surfaces adding to the austere grandeur of the architecture. Everything within the chamber seems to have been constructed on a scale far beyond ordinary purpose, giving the hall a distinctly imposing presence. }{Blackspire}{}{}{}{1.000}{}
+E {564}{s}{s}{4}{0}{}{1.000}{}{0.00}
+E {571}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {565}{e}{e}{2}{0}{}{1.000}{}{0.00}
+
+R {569}{0}{}{Blackspire Hall (e,w,n,s)}{ }{The enormous octagonal hall is fashioned entirely from dark stone, with smooth flagstones covering the floor and immense pillars reaching towards a distant vaulted ceiling. Faintly glowing green runes trace intricate patterns across the pillars, their soft radiance contrasting with the otherwise subdued surroundings. An even light fills the chamber, though no lamps, windows or other apparent sources can be found. There is something distinctly unnatural about the place, as though its very construction follows principles far removed from the ordinary world. }{Blackspire}{}{}{}{1.000}{}
+E {564}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {572}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {566}{e}{e}{2}{0}{}{1.000}{}{0.00}
+
+R {570}{0}{}{Blackspire Hall (e,w,n,s)}{ }{The enormous octagonal hall is fashioned entirely from dark stone, with smooth flagstones covering the floor and immense pillars reaching towards a distant vaulted ceiling. Faintly glowing green runes trace intricate patterns across the pillars, their soft radiance contrasting with the otherwise subdued surroundings. An even light fills the chamber, though no lamps, windows or other apparent sources can be found. There is something distinctly unnatural about the place, as though its very construction follows principles far removed from the ordinary world. }{Blackspire}{}{}{}{1.000}{}
+E {567}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {573}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {574}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {575}{s}{s}{4}{0}{}{1.000}{}{0.00}
+
+R {571}{0}{}{Blackspire Hall (e,w,n,s)}{ }{An immense octagonal hall of dark stone stretches beneath a soaring vaulted ceiling. The vast chamber is evenly illuminated by an unseen source, casting a soft, muted light across the smooth stone blocks that pave the floor. Four enormous pillars dominate the hall, their imposing surfaces adorned with intricate runes that glow with a faint green light. The dark stonework and unusual illumination lend the chamber an air of ancient mystery, while the sheer scale of the architecture speaks to the extraordinary purpose for which the Blackspire was built. }{Blackspire}{}{}{}{1.000}{}
+E {567}{s}{s}{4}{0}{}{1.000}{}{0.00}
+E {574}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {568}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {660}{n}{n}{1}{0}{}{1.000}{}{0.00}
+
+R {572}{0}{}{Blackspire Hall (e,w,n,s)}{ }{An immense octagonal hall of dark stone stretches beneath a soaring vaulted ceiling. The vast chamber is evenly illuminated by an unseen source, casting a soft, muted light across the smooth stone blocks that pave the floor. Four enormous pillars dominate the hall, their imposing surfaces adorned with intricate runes that glow with a faint green light. The dark stonework and unusual illumination lend the chamber an air of ancient mystery, while the sheer scale of the architecture speaks to the extraordinary purpose for which the Blackspire was built. }{Blackspire}{}{}{}{1.000}{}
+E {567}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {575}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {569}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {636}{s}{s}{4}{0}{}{1.000}{}{0.00}
+
+R {573}{0}{}{Blackspire Hall (e,w,n,s)}{ }{An immense octagonal hall of dark stone stretches beneath a soaring vaulted ceiling. The vast chamber is evenly illuminated by an unseen source, casting a soft, muted light across the smooth stone blocks that pave the floor. Four enormous pillars dominate the hall, their imposing surfaces adorned with intricate runes that glow with a faint green light. The dark stonework and unusual illumination lend the chamber an air of ancient mystery, while the sheer scale of the architecture speaks to the extraordinary purpose for which the Blackspire was built. }{Blackspire}{}{}{}{1.000}{}
+E {570}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {576}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {577}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {578}{s}{s}{4}{0}{}{1.000}{}{0.00}
+
+R {574}{0}{}{Blackspire Hall (e,w,n,s)}{ }{An immense octagonal hall of dark stone stretches beneath a soaring vaulted ceiling. The vast chamber is evenly illuminated by an unseen source, casting a soft, muted light across the smooth stone blocks that pave the floor. Four enormous pillars dominate the hall, their imposing surfaces adorned with intricate runes that glow with a faint green light. The dark stonework and unusual illumination lend the chamber an air of ancient mystery, while the sheer scale of the architecture speaks to the extraordinary purpose for which the Blackspire was built. }{Blackspire}{}{}{}{1.000}{}
+E {570}{s}{s}{4}{0}{}{1.000}{}{0.00}
+E {577}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {571}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {659}{n}{n}{1}{0}{}{1.000}{}{0.00}
+
+R {575}{0}{}{Blackspire Hall (e,w,n,s)}{ }{An immense octagonal hall of dark stone stretches beneath a soaring vaulted ceiling. The vast chamber is evenly illuminated by an unseen source, casting a soft, muted light across the smooth stone blocks that pave the floor. Four enormous pillars dominate the hall, their imposing surfaces adorned with intricate runes that glow with a faint green light. The dark stonework and unusual illumination lend the chamber an air of ancient mystery, while the sheer scale of the architecture speaks to the extraordinary purpose for which the Blackspire was built. }{Blackspire}{}{}{}{1.000}{}
+E {570}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {578}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {572}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {635}{s}{s}{4}{0}{}{1.000}{}{0.00}
+
+R {576}{0}{}{Blackspire Hall (e,n,s)}{ }{An immense octagonal hall stretches out before you, its dark stone walls rising high into a vaulted ceiling far above. The vast chamber is evenly illuminated by an unseen source, casting a muted light across the smooth stone blocks beneath you. Four enormous pillars of dark stone dominate the hall, their imposing surfaces adorned with intricate runes that glow faintly green, lending the chamber an unsettling, otherworldly presence. At the very centre of the hall stand two great portals, their shimmering surfaces revealing glimpses of the places beyond. One opens onto the exterior of the tower, offering a view of the world from which you entered, while the other provides passage to some distant part of the Blackspire. Despite the sheer scale of the chamber, an unnatural stillness hangs in the air, as though the tower itself is quietly watching those who enter. Despite the sheer scale of the chamber, an unnatural stillness hangs in the air, as though the tower itself is quietly watching those who enter. }{Blackspire}{}{}{}{1.000}{}
+E {573}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {579}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {580}{s}{s}{4}{0}{}{1.000}{}{0.00}
+
+R {577}{0}{}{Blackspire Hall (e,w,n,s)}{ }{An immense octagonal hall of dark stone stretches beneath a soaring vaulted ceiling. The vast chamber is evenly illuminated by an unseen source, casting a soft, muted light across the smooth stone blocks that pave the floor. Four enormous pillars dominate the hall, their imposing surfaces adorned with intricate runes that glow with a faint green light. The dark stonework and unusual illumination lend the chamber an air of ancient mystery, while the sheer scale of the architecture speaks to the extraordinary purpose for which the Blackspire was built. }{Blackspire}{}{}{}{1.000}{}
+E {573}{s}{s}{4}{0}{}{1.000}{}{0.00}
+E {579}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {574}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {582}{n}{n}{1}{0}{}{1.000}{}{0.00}
+
+R {578}{0}{}{Blackspire Hall (e,w,n,s)}{ }{A colossal octagonal chamber of dark stone rises beneath an immense vaulted ceiling, its vast interior bathed in a steady, unexplained light. Four towering pillars stand prominently within the hall, their dark surfaces etched with elaborate runes that shimmer with a subdued green glow. Smooth blocks of dark stone form the floor, their carefully fitted surfaces adding to the austere grandeur of the architecture. Everything within the chamber seems to have been constructed on a scale far beyond ordinary purpose, giving the hall a distinctly imposing presence. }{Blackspire}{}{}{}{1.000}{}
+E {573}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {580}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {575}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {634}{s}{s}{4}{0}{}{1.000}{}{0.00}
+
+R {579}{0}{}{Blackspire Hall (e,n,s)}{ }{An immense octagonal hall of dark stone stretches beneath a soaring vaulted ceiling. The vast chamber is evenly illuminated by an unseen source, casting a soft, muted light across the smooth stone blocks that pave the floor. Four enormous pillars dominate the hall, their imposing surfaces adorned with intricate runes that glow with a faint green light. The dark stonework and unusual illumination lend the chamber an air of ancient mystery, while the sheer scale of the architecture speaks to the extraordinary purpose for which the Blackspire was built. }{Blackspire}{}{}{}{1.000}{}
+E {576}{s}{s}{4}{0}{}{1.000}{}{0.00}
+E {577}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {581}{n}{n}{1}{0}{}{1.000}{}{0.00}
+
+R {580}{0}{}{Blackspire Hall (e,n,s)}{ }{An immense octagonal hall of dark stone stretches beneath a soaring vaulted ceiling. The vast chamber is evenly illuminated by an unseen source, casting a soft, muted light across the smooth stone blocks that pave the floor. Four enormous pillars dominate the hall, their imposing surfaces adorned with intricate runes that glow with a faint green light. The dark stonework and unusual illumination lend the chamber an air of ancient mystery, while the sheer scale of the architecture speaks to the extraordinary purpose for which the Blackspire was built. }{Blackspire}{}{}{}{1.000}{}
+E {576}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {633}{s}{s}{4}{0}{}{1.000}{}{0.00}
+E {578}{e}{e}{2}{0}{}{1.000}{}{0.00}
+
+R {581}{0}{}{Blackspire Hall (e,ne,s)}{ }{A colossal octagonal chamber of dark stone rises beneath an immense vaulted ceiling, its vast interior bathed in a steady, unexplained light. Four towering pillars stand prominently within the hall, their dark surfaces etched with elaborate runes that shimmer with a subdued green glow. Smooth blocks of dark stone form the floor, their carefully fitted surfaces adding to the austere grandeur of the architecture. Everything within the chamber seems to have been constructed on a scale far beyond ordinary purpose, giving the hall a distinctly imposing presence. }{Blackspire}{}{}{}{1.000}{}
+E {579}{s}{s}{4}{0}{}{1.000}{}{0.00}
+E {582}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {583}{ne}{ne}{3}{0}{}{1.000}{}{0.00}
+
+R {582}{0}{}{Blackspire Hall (e,w,n,s)}{ }{An immense octagonal hall of dark stone stretches beneath a soaring vaulted ceiling. The vast chamber is evenly illuminated by an unseen source, casting a soft, muted light across the smooth stone blocks that pave the floor. Four enormous pillars dominate the hall, their imposing surfaces adorned with intricate runes that glow with a faint green light. The dark stonework and unusual illumination lend the chamber an air of ancient mystery, while the sheer scale of the architecture speaks to the extraordinary purpose for which the Blackspire was built. }{Blackspire}{}{}{}{1.000}{}
+E {581}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {583}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {577}{s}{s}{4}{0}{}{1.000}{}{0.00}
+E {659}{e}{e}{2}{0}{}{1.000}{}{0.00}
+
+R {583}{0}{}{Blackspire Hall (sw,e,ne,s)}{ }{The enormous octagonal hall is fashioned entirely from dark stone, with smooth flagstones covering the floor and immense pillars reaching towards a distant vaulted ceiling. Faintly glowing green runes trace intricate patterns across the pillars, their soft radiance contrasting with the otherwise subdued surroundings. An even light fills the chamber, though no lamps, windows or other apparent sources can be found. There is something distinctly unnatural about the place, as though its very construction follows principles far removed from the ordinary world. }{Blackspire}{}{}{}{1.000}{}
+E {581}{sw}{sw}{12}{0}{}{1.000}{}{0.00}
+E {584}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {585}{ne}{ne}{3}{0}{}{1.000}{}{0.00}
+E {582}{s}{s}{4}{0}{}{1.000}{}{0.00}
+
+R {584}{0}{}{Blackspire Hall (e,w,n,s)}{ }{The enormous octagonal hall is fashioned entirely from dark stone, with smooth flagstones covering the floor and immense pillars reaching towards a distant vaulted ceiling. Faintly glowing green runes trace intricate patterns across the pillars, their soft radiance contrasting with the otherwise subdued surroundings. An even light fills the chamber, though no lamps, windows or other apparent sources can be found. There is something distinctly unnatural about the place, as though its very construction follows principles far removed from the ordinary world. }{Blackspire}{}{}{}{1.000}{}
+E {583}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {585}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {653}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {659}{s}{s}{4}{0}{}{1.000}{}{0.00}
+
+R {585}{0}{}{Blackspire Hall (sw,e,ne,s)}{ }{An immense octagonal hall stretches out before you, its dark stone walls rising high into a vaulted ceiling far above. The vast chamber is evenly illuminated by an unseen source, casting a muted light across the smooth stone blocks beneath you. Four enormous pillars of dark stone dominate the hall, their imposing surfaces adorned with intricate runes that glow faintly green, lending the chamber an unsettling, otherworldly presence. At the very centre of the hall stand two great portals, their shimmering surfaces revealing glimpses of the places beyond. One opens onto the exterior of the tower, offering a view of the world from which you entered, while the other provides passage to some distant part of the Blackspire. Despite the sheer scale of the chamber, an unnatural stillness hangs in the air, as though the tower itself is quietly watching those who enter. Despite the sheer scale of the chamber, an unnatural stillness hangs in the air, as though the tower itself is quietly watching those who enter. }{Blackspire}{}{}{}{1.000}{}
+E {583}{sw}{sw}{12}{0}{}{1.000}{}{0.00}
+E {586}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {587}{ne}{ne}{3}{0}{}{1.000}{}{0.00}
+E {584}{s}{s}{4}{0}{}{1.000}{}{0.00}
+
+R {586}{0}{}{Blackspire Hall (e,w,n,s)}{ }{An immense octagonal hall stretches out before you, its dark stone walls rising high into a vaulted ceiling far above. The vast chamber is evenly illuminated by an unseen source, casting a muted light across the smooth stone blocks beneath you. Four enormous pillars of dark stone dominate the hall, their imposing surfaces adorned with intricate runes that glow faintly green, lending the chamber an unsettling, otherworldly presence. At the very centre of the hall stand two great portals, their shimmering surfaces revealing glimpses of the places beyond. One opens onto the exterior of the tower, offering a view of the world from which you entered, while the other provides passage to some distant part of the Blackspire. Despite the sheer scale of the chamber, an unnatural stillness hangs in the air, as though the tower itself is quietly watching those who enter. Despite the sheer scale of the chamber, an unnatural stillness hangs in the air, as though the tower itself is quietly watching those who enter. }{Blackspire}{}{}{}{1.000}{}
+E {585}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {587}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {653}{s}{s}{4}{0}{}{1.000}{}{0.00}
+E {681}{e}{e}{2}{0}{}{1.000}{}{0.00}
+
+R {587}{0}{}{Blackspire Hall (sw,e,ne,s)}{ }{The enormous octagonal hall is fashioned entirely from dark stone, with smooth flagstones covering the floor and immense pillars reaching towards a distant vaulted ceiling. Faintly glowing green runes trace intricate patterns across the pillars, their soft radiance contrasting with the otherwise subdued surroundings. An even light fills the chamber, though no lamps, windows or other apparent sources can be found. There is something distinctly unnatural about the place, as though its very construction follows principles far removed from the ordinary world. }{Blackspire}{}{}{}{1.000}{}
+E {585}{sw}{sw}{12}{0}{}{1.000}{}{0.00}
+E {588}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {589}{ne}{ne}{3}{0}{}{1.000}{}{0.00}
+E {586}{s}{s}{4}{0}{}{1.000}{}{0.00}
+
+R {588}{0}{}{Blackspire Hall (e,w,n,s)}{ }{An immense octagonal hall of dark stone stretches beneath a soaring vaulted ceiling. The vast chamber is evenly illuminated by an unseen source, casting a soft, muted light across the smooth stone blocks that pave the floor. Four enormous pillars dominate the hall, their imposing surfaces adorned with intricate runes that glow with a faint green light. The dark stonework and unusual illumination lend the chamber an air of ancient mystery, while the sheer scale of the architecture speaks to the extraordinary purpose for which the Blackspire was built. }{Blackspire}{}{}{}{1.000}{}
+E {587}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {589}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {681}{s}{s}{4}{0}{}{1.000}{}{0.00}
+E {592}{e}{e}{2}{0}{}{1.000}{}{0.00}
+
+R {589}{0}{}{Blackspire Hall (sw,e,s)}{ }{A colossal octagonal chamber of dark stone rises beneath an immense vaulted ceiling, its vast interior bathed in a steady, unexplained light. Four towering pillars stand prominently within the hall, their dark surfaces etched with elaborate runes that shimmer with a subdued green glow. Smooth blocks of dark stone form the floor, their carefully fitted surfaces adding to the austere grandeur of the architecture. Everything within the chamber seems to have been constructed on a scale far beyond ordinary purpose, giving the hall a distinctly imposing presence. }{Blackspire}{}{}{}{1.000}{}
+E {587}{sw}{sw}{12}{0}{}{1.000}{}{0.00}
+E {590}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {588}{s}{s}{4}{0}{}{1.000}{}{0.00}
+
+R {590}{0}{}{Blackspire Hall (e,w,s)}{ }{A colossal octagonal chamber of dark stone rises beneath an immense vaulted ceiling, its vast interior bathed in a steady, unexplained light. Four towering pillars stand prominently within the hall, their dark surfaces etched with elaborate runes that shimmer with a subdued green glow. Smooth blocks of dark stone form the floor, their carefully fitted surfaces adding to the austere grandeur of the architecture. Everything within the chamber seems to have been constructed on a scale far beyond ordinary purpose, giving the hall a distinctly imposing presence. }{Blackspire}{}{}{}{1.000}{}
+E {589}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {591}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {592}{s}{s}{4}{0}{}{1.000}{}{0.00}
+
+R {591}{0}{}{Blackspire Hall (e,w,s)}{ }{A colossal octagonal chamber of dark stone rises beneath an immense vaulted ceiling, its vast interior bathed in a steady, unexplained light. Four towering pillars stand prominently within the hall, their dark surfaces etched with elaborate runes that shimmer with a subdued green glow. Smooth blocks of dark stone form the floor, their carefully fitted surfaces adding to the austere grandeur of the architecture. Everything within the chamber seems to have been constructed on a scale far beyond ordinary purpose, giving the hall a distinctly imposing presence. }{Blackspire}{}{}{}{1.000}{}
+E {590}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {593}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {594}{s}{s}{4}{0}{}{1.000}{}{0.00}
+
+R {592}{0}{}{Blackspire Hall (e,w,n,s)}{ }{An immense octagonal hall stretches out before you, its dark stone walls rising high into a vaulted ceiling far above. The vast chamber is evenly illuminated by an unseen source, casting a muted light across the smooth stone blocks beneath you. Four enormous pillars of dark stone dominate the hall, their imposing surfaces adorned with intricate runes that glow faintly green, lending the chamber an unsettling, otherworldly presence. At the very centre of the hall stand two great portals, their shimmering surfaces revealing glimpses of the places beyond. One opens onto the exterior of the tower, offering a view of the world from which you entered, while the other provides passage to some distant part of the Blackspire. Despite the sheer scale of the chamber, an unnatural stillness hangs in the air, as though the tower itself is quietly watching those who enter. Despite the sheer scale of the chamber, an unnatural stillness hangs in the air, as though the tower itself is quietly watching those who enter. }{Blackspire}{}{}{}{1.000}{}
+E {590}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {682}{s}{s}{4}{0}{}{1.000}{}{0.00}
+E {594}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {588}{w}{w}{8}{0}{}{1.000}{}{0.00}
+
+R {593}{0}{}{Blackspire Hall (e,w,s)}{ }{An immense octagonal hall of dark stone stretches beneath a soaring vaulted ceiling. The vast chamber is evenly illuminated by an unseen source, casting a soft, muted light across the smooth stone blocks that pave the floor. Four enormous pillars dominate the hall, their imposing surfaces adorned with intricate runes that glow with a faint green light. The dark stonework and unusual illumination lend the chamber an air of ancient mystery, while the sheer scale of the architecture speaks to the extraordinary purpose for which the Blackspire was built. }{Blackspire}{}{}{}{1.000}{}
+E {591}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {595}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {596}{s}{s}{4}{0}{}{1.000}{}{0.00}
+
+R {594}{0}{}{Blackspire Hall (e,w,n,s)}{ }{A colossal octagonal chamber of dark stone rises beneath an immense vaulted ceiling, its vast interior bathed in a steady, unexplained light. Four towering pillars stand prominently within the hall, their dark surfaces etched with elaborate runes that shimmer with a subdued green glow. Smooth blocks of dark stone form the floor, their carefully fitted surfaces adding to the austere grandeur of the architecture. Everything within the chamber seems to have been constructed on a scale far beyond ordinary purpose, giving the hall a distinctly imposing presence. }{Blackspire}{}{}{}{1.000}{}
+E {591}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {683}{s}{s}{4}{0}{}{1.000}{}{0.00}
+E {596}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {592}{w}{w}{8}{0}{}{1.000}{}{0.00}
+
+R {595}{0}{}{Blackspire Hall (se,w,s)}{ }{A colossal octagonal chamber of dark stone rises beneath an immense vaulted ceiling, its vast interior bathed in a steady, unexplained light. Four towering pillars stand prominently within the hall, their dark surfaces etched with elaborate runes that shimmer with a subdued green glow. Smooth blocks of dark stone form the floor, their carefully fitted surfaces adding to the austere grandeur of the architecture. Everything within the chamber seems to have been constructed on a scale far beyond ordinary purpose, giving the hall a distinctly imposing presence. }{Blackspire}{}{}{}{1.000}{}
+E {593}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {597}{se}{se}{6}{0}{}{1.000}{}{0.00}
+E {598}{s}{s}{4}{0}{}{1.000}{}{0.00}
+
+R {596}{0}{}{Blackspire Hall (e,w,n,s)}{ }{An immense octagonal hall stretches out before you, its dark stone walls rising high into a vaulted ceiling far above. The vast chamber is evenly illuminated by an unseen source, casting a muted light across the smooth stone blocks beneath you. Four enormous pillars of dark stone dominate the hall, their imposing surfaces adorned with intricate runes that glow faintly green, lending the chamber an unsettling, otherworldly presence. At the very centre of the hall stand two great portals, their shimmering surfaces revealing glimpses of the places beyond. One opens onto the exterior of the tower, offering a view of the world from which you entered, while the other provides passage to some distant part of the Blackspire. Despite the sheer scale of the chamber, an unnatural stillness hangs in the air, as though the tower itself is quietly watching those who enter. Despite the sheer scale of the chamber, an unnatural stillness hangs in the air, as though the tower itself is quietly watching those who enter. }{Blackspire}{}{}{}{1.000}{}
+E {593}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {684}{s}{s}{4}{0}{}{1.000}{}{0.00}
+E {598}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {594}{w}{w}{8}{0}{}{1.000}{}{0.00}
+
+R {597}{0}{}{Blackspire Hall (se,w,nw,s)}{ }{The enormous octagonal hall is fashioned entirely from dark stone, with smooth flagstones covering the floor and immense pillars reaching towards a distant vaulted ceiling. Faintly glowing green runes trace intricate patterns across the pillars, their soft radiance contrasting with the otherwise subdued surroundings. An even light fills the chamber, though no lamps, windows or other apparent sources can be found. There is something distinctly unnatural about the place, as though its very construction follows principles far removed from the ordinary world. }{Blackspire}{}{}{}{1.000}{}
+E {595}{nw}{nw}{9}{0}{}{1.000}{}{0.00}
+E {599}{se}{se}{6}{0}{}{1.000}{}{0.00}
+E {598}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {600}{s}{s}{4}{0}{}{1.000}{}{0.00}
+
+R {598}{0}{}{Blackspire Hall (e,w,n,s)}{ }{The enormous octagonal hall is fashioned entirely from dark stone, with smooth flagstones covering the floor and immense pillars reaching towards a distant vaulted ceiling. Faintly glowing green runes trace intricate patterns across the pillars, their soft radiance contrasting with the otherwise subdued surroundings. An even light fills the chamber, though no lamps, windows or other apparent sources can be found. There is something distinctly unnatural about the place, as though its very construction follows principles far removed from the ordinary world. }{Blackspire}{}{}{}{1.000}{}
+E {595}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {597}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {685}{s}{s}{4}{0}{}{1.000}{}{0.00}
+E {596}{w}{w}{8}{0}{}{1.000}{}{0.00}
+
+R {599}{0}{}{Blackspire Hall (se,w,nw,s)}{ }{An immense octagonal hall stretches out before you, its dark stone walls rising high into a vaulted ceiling far above. The vast chamber is evenly illuminated by an unseen source, casting a muted light across the smooth stone blocks beneath you. Four enormous pillars of dark stone dominate the hall, their imposing surfaces adorned with intricate runes that glow faintly green, lending the chamber an unsettling, otherworldly presence. At the very centre of the hall stand two great portals, their shimmering surfaces revealing glimpses of the places beyond. One opens onto the exterior of the tower, offering a view of the world from which you entered, while the other provides passage to some distant part of the Blackspire. Despite the sheer scale of the chamber, an unnatural stillness hangs in the air, as though the tower itself is quietly watching those who enter. Despite the sheer scale of the chamber, an unnatural stillness hangs in the air, as though the tower itself is quietly watching those who enter. }{Blackspire}{}{}{}{1.000}{}
+E {597}{nw}{nw}{9}{0}{}{1.000}{}{0.00}
+E {601}{se}{se}{6}{0}{}{1.000}{}{0.00}
+E {600}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {602}{s}{s}{4}{0}{}{1.000}{}{0.00}
+
+R {600}{0}{}{Blackspire Hall (e,w,n,s)}{ }{A colossal octagonal chamber of dark stone rises beneath an immense vaulted ceiling, its vast interior bathed in a steady, unexplained light. Four towering pillars stand prominently within the hall, their dark surfaces etched with elaborate runes that shimmer with a subdued green glow. Smooth blocks of dark stone form the floor, their carefully fitted surfaces adding to the austere grandeur of the architecture. Everything within the chamber seems to have been constructed on a scale far beyond ordinary purpose, giving the hall a distinctly imposing presence. }{Blackspire}{}{}{}{1.000}{}
+E {597}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {599}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {685}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {673}{s}{s}{4}{0}{}{1.000}{}{0.00}
+
+R {601}{0}{}{Blackspire Hall (se,w,nw,s)}{ }{An immense octagonal hall of dark stone stretches beneath a soaring vaulted ceiling. The vast chamber is evenly illuminated by an unseen source, casting a soft, muted light across the smooth stone blocks that pave the floor. Four enormous pillars dominate the hall, their imposing surfaces adorned with intricate runes that glow with a faint green light. The dark stonework and unusual illumination lend the chamber an air of ancient mystery, while the sheer scale of the architecture speaks to the extraordinary purpose for which the Blackspire was built. }{Blackspire}{}{}{}{1.000}{}
+E {599}{nw}{nw}{9}{0}{}{1.000}{}{0.00}
+E {603}{se}{se}{6}{0}{}{1.000}{}{0.00}
+E {602}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {604}{s}{s}{4}{0}{}{1.000}{}{0.00}
+
+R {602}{0}{}{Blackspire Hall (e,w,n,s)}{ }{The enormous octagonal hall is fashioned entirely from dark stone, with smooth flagstones covering the floor and immense pillars reaching towards a distant vaulted ceiling. Faintly glowing green runes trace intricate patterns across the pillars, their soft radiance contrasting with the otherwise subdued surroundings. An even light fills the chamber, though no lamps, windows or other apparent sources can be found. There is something distinctly unnatural about the place, as though its very construction follows principles far removed from the ordinary world. }{Blackspire}{}{}{}{1.000}{}
+E {599}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {601}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {672}{s}{s}{4}{0}{}{1.000}{}{0.00}
+E {673}{w}{w}{8}{0}{}{1.000}{}{0.00}
+
+R {603}{0}{}{Blackspire Hall (w,nw,s)}{ }{A colossal octagonal chamber of dark stone rises beneath an immense vaulted ceiling, its vast interior bathed in a steady, unexplained light. Four towering pillars stand prominently within the hall, their dark surfaces etched with elaborate runes that shimmer with a subdued green glow. Smooth blocks of dark stone form the floor, their carefully fitted surfaces adding to the austere grandeur of the architecture. Everything within the chamber seems to have been constructed on a scale far beyond ordinary purpose, giving the hall a distinctly imposing presence. }{Blackspire}{}{}{}{1.000}{}
+E {601}{nw}{nw}{9}{0}{}{1.000}{}{0.00}
+E {604}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {605}{s}{s}{4}{0}{}{1.000}{}{0.00}
+
+R {604}{0}{}{Blackspire Hall (e,w,n,s)}{ }{The enormous octagonal hall is fashioned entirely from dark stone, with smooth flagstones covering the floor and immense pillars reaching towards a distant vaulted ceiling. Faintly glowing green runes trace intricate patterns across the pillars, their soft radiance contrasting with the otherwise subdued surroundings. An even light fills the chamber, though no lamps, windows or other apparent sources can be found. There is something distinctly unnatural about the place, as though its very construction follows principles far removed from the ordinary world. }{Blackspire}{}{}{}{1.000}{}
+E {601}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {603}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {606}{s}{s}{4}{0}{}{1.000}{}{0.00}
+E {672}{w}{w}{8}{0}{}{1.000}{}{0.00}
+
+R {605}{0}{}{Blackspire Hall (w,n,s)}{ }{A colossal octagonal chamber of dark stone rises beneath an immense vaulted ceiling, its vast interior bathed in a steady, unexplained light. Four towering pillars stand prominently within the hall, their dark surfaces etched with elaborate runes that shimmer with a subdued green glow. Smooth blocks of dark stone form the floor, their carefully fitted surfaces adding to the austere grandeur of the architecture. Everything within the chamber seems to have been constructed on a scale far beyond ordinary purpose, giving the hall a distinctly imposing presence. }{Blackspire}{}{}{}{1.000}{}
+E {603}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {606}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {607}{s}{s}{4}{0}{}{1.000}{}{0.00}
+
+R {606}{0}{}{Blackspire Hall (e,w,n,s)}{ }{An immense octagonal hall of dark stone stretches beneath a soaring vaulted ceiling. The vast chamber is evenly illuminated by an unseen source, casting a soft, muted light across the smooth stone blocks that pave the floor. Four enormous pillars dominate the hall, their imposing surfaces adorned with intricate runes that glow with a faint green light. The dark stonework and unusual illumination lend the chamber an air of ancient mystery, while the sheer scale of the architecture speaks to the extraordinary purpose for which the Blackspire was built. }{Blackspire}{}{}{}{1.000}{}
+E {605}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {670}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {604}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {608}{s}{s}{4}{0}{}{1.000}{}{0.00}
+
+R {607}{0}{}{Blackspire Hall (w,n,s)}{ }{An immense octagonal hall of dark stone stretches beneath a soaring vaulted ceiling. The vast chamber is evenly illuminated by an unseen source, casting a soft, muted light across the smooth stone blocks that pave the floor. Four enormous pillars dominate the hall, their imposing surfaces adorned with intricate runes that glow with a faint green light. The dark stonework and unusual illumination lend the chamber an air of ancient mystery, while the sheer scale of the architecture speaks to the extraordinary purpose for which the Blackspire was built. }{Blackspire}{}{}{}{1.000}{}
+E {605}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {608}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {609}{s}{s}{4}{0}{}{1.000}{}{0.00}
+
+R {608}{0}{}{Blackspire Hall (e,w,n,s)}{ }{The enormous octagonal hall is fashioned entirely from dark stone, with smooth flagstones covering the floor and immense pillars reaching towards a distant vaulted ceiling. Faintly glowing green runes trace intricate patterns across the pillars, their soft radiance contrasting with the otherwise subdued surroundings. An even light fills the chamber, though no lamps, windows or other apparent sources can be found. There is something distinctly unnatural about the place, as though its very construction follows principles far removed from the ordinary world. }{Blackspire}{}{}{}{1.000}{}
+E {607}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {610}{s}{s}{4}{0}{}{1.000}{}{0.00}
+E {606}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {649}{w}{w}{8}{0}{}{1.000}{}{0.00}
+
+R {609}{0}{}{Blackspire Hall (w,n,s)}{ }{The enormous octagonal hall is fashioned entirely from dark stone, with smooth flagstones covering the floor and immense pillars reaching towards a distant vaulted ceiling. Faintly glowing green runes trace intricate patterns across the pillars, their soft radiance contrasting with the otherwise subdued surroundings. An even light fills the chamber, though no lamps, windows or other apparent sources can be found. There is something distinctly unnatural about the place, as though its very construction follows principles far removed from the ordinary world. }{Blackspire}{}{}{}{1.000}{}
+E {607}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {610}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {611}{s}{s}{4}{0}{}{1.000}{}{0.00}
+
+R {610}{0}{}{Blackspire Hall (e,w,n,s)}{ }{An immense octagonal hall of dark stone stretches beneath a soaring vaulted ceiling. The vast chamber is evenly illuminated by an unseen source, casting a soft, muted light across the smooth stone blocks that pave the floor. Four enormous pillars dominate the hall, their imposing surfaces adorned with intricate runes that glow with a faint green light. The dark stonework and unusual illumination lend the chamber an air of ancient mystery, while the sheer scale of the architecture speaks to the extraordinary purpose for which the Blackspire was built. }{Blackspire}{}{}{}{1.000}{}
+E {609}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {646}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {608}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {613}{s}{s}{4}{0}{}{1.000}{}{0.00}
+
+R {611}{0}{}{Blackspire Hall (sw,w,n)}{ }{An immense octagonal hall of dark stone stretches beneath a soaring vaulted ceiling. The vast chamber is evenly illuminated by an unseen source, casting a soft, muted light across the smooth stone blocks that pave the floor. Four enormous pillars dominate the hall, their imposing surfaces adorned with intricate runes that glow with a faint green light. The dark stonework and unusual illumination lend the chamber an air of ancient mystery, while the sheer scale of the architecture speaks to the extraordinary purpose for which the Blackspire was built. }{Blackspire}{}{}{}{1.000}{}
+E {609}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {612}{sw}{sw}{12}{0}{}{1.000}{}{0.00}
+E {613}{w}{w}{8}{0}{}{1.000}{}{0.00}
+
+R {612}{0}{}{Blackspire Hall (sw,w,ne,n)}{ }{An immense octagonal hall of dark stone stretches beneath a soaring vaulted ceiling. The vast chamber is evenly illuminated by an unseen source, casting a soft, muted light across the smooth stone blocks that pave the floor. Four enormous pillars dominate the hall, their imposing surfaces adorned with intricate runes that glow with a faint green light. The dark stonework and unusual illumination lend the chamber an air of ancient mystery, while the sheer scale of the architecture speaks to the extraordinary purpose for which the Blackspire was built. }{Blackspire}{}{}{}{1.000}{}
+E {611}{ne}{ne}{3}{0}{}{1.000}{}{0.00}
+E {614}{sw}{sw}{12}{0}{}{1.000}{}{0.00}
+E {615}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {613}{n}{n}{1}{0}{}{1.000}{}{0.00}
+
+R {613}{0}{}{Blackspire Hall (e,w,n,s)}{ }{A colossal octagonal chamber of dark stone rises beneath an immense vaulted ceiling, its vast interior bathed in a steady, unexplained light. Four towering pillars stand prominently within the hall, their dark surfaces etched with elaborate runes that shimmer with a subdued green glow. Smooth blocks of dark stone form the floor, their carefully fitted surfaces adding to the austere grandeur of the architecture. Everything within the chamber seems to have been constructed on a scale far beyond ordinary purpose, giving the hall a distinctly imposing presence. }{Blackspire}{}{}{}{1.000}{}
+E {611}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {612}{s}{s}{4}{0}{}{1.000}{}{0.00}
+E {610}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {650}{w}{w}{8}{0}{}{1.000}{}{0.00}
+
+R {614}{0}{}{Blackspire Hall (sw,w,ne,n)}{ }{The enormous octagonal hall is fashioned entirely from dark stone, with smooth flagstones covering the floor and immense pillars reaching towards a distant vaulted ceiling. Faintly glowing green runes trace intricate patterns across the pillars, their soft radiance contrasting with the otherwise subdued surroundings. An even light fills the chamber, though no lamps, windows or other apparent sources can be found. There is something distinctly unnatural about the place, as though its very construction follows principles far removed from the ordinary world. }{Blackspire}{}{}{}{1.000}{}
+E {612}{ne}{ne}{3}{0}{}{1.000}{}{0.00}
+E {616}{sw}{sw}{12}{0}{}{1.000}{}{0.00}
+E {617}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {615}{n}{n}{1}{0}{}{1.000}{}{0.00}
+
+R {615}{0}{}{Blackspire Hall (e,w,n,s)}{ }{The enormous octagonal hall is fashioned entirely from dark stone, with smooth flagstones covering the floor and immense pillars reaching towards a distant vaulted ceiling. Faintly glowing green runes trace intricate patterns across the pillars, their soft radiance contrasting with the otherwise subdued surroundings. An even light fills the chamber, though no lamps, windows or other apparent sources can be found. There is something distinctly unnatural about the place, as though its very construction follows principles far removed from the ordinary world. }{Blackspire}{}{}{}{1.000}{}
+E {612}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {614}{s}{s}{4}{0}{}{1.000}{}{0.00}
+E {650}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {651}{w}{w}{8}{0}{}{1.000}{}{0.00}
+
+R {616}{0}{}{Blackspire Hall (sw,w,ne,n)}{ }{The enormous octagonal hall is fashioned entirely from dark stone, with smooth flagstones covering the floor and immense pillars reaching towards a distant vaulted ceiling. Faintly glowing green runes trace intricate patterns across the pillars, their soft radiance contrasting with the otherwise subdued surroundings. An even light fills the chamber, though no lamps, windows or other apparent sources can be found. There is something distinctly unnatural about the place, as though its very construction follows principles far removed from the ordinary world. }{Blackspire}{}{}{}{1.000}{}
+E {614}{ne}{ne}{3}{0}{}{1.000}{}{0.00}
+E {618}{sw}{sw}{12}{0}{}{1.000}{}{0.00}
+E {619}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {617}{n}{n}{1}{0}{}{1.000}{}{0.00}
+
+R {617}{0}{}{Blackspire Hall (e,w,n,s)}{ }{A colossal octagonal chamber of dark stone rises beneath an immense vaulted ceiling, its vast interior bathed in a steady, unexplained light. Four towering pillars stand prominently within the hall, their dark surfaces etched with elaborate runes that shimmer with a subdued green glow. Smooth blocks of dark stone form the floor, their carefully fitted surfaces adding to the austere grandeur of the architecture. Everything within the chamber seems to have been constructed on a scale far beyond ordinary purpose, giving the hall a distinctly imposing presence. }{Blackspire}{}{}{}{1.000}{}
+E {614}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {616}{s}{s}{4}{0}{}{1.000}{}{0.00}
+E {637}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {651}{n}{n}{1}{0}{}{1.000}{}{0.00}
+
+R {618}{0}{}{Blackspire Hall (w,ne,n)}{ }{An immense octagonal hall of dark stone stretches beneath a soaring vaulted ceiling. The vast chamber is evenly illuminated by an unseen source, casting a soft, muted light across the smooth stone blocks that pave the floor. Four enormous pillars dominate the hall, their imposing surfaces adorned with intricate runes that glow with a faint green light. The dark stonework and unusual illumination lend the chamber an air of ancient mystery, while the sheer scale of the architecture speaks to the extraordinary purpose for which the Blackspire was built. }{Blackspire}{}{}{}{1.000}{}
+E {616}{ne}{ne}{3}{0}{}{1.000}{}{0.00}
+E {620}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {619}{n}{n}{1}{0}{}{1.000}{}{0.00}
+
+R {619}{0}{}{Blackspire Hall (e,w,n,s)}{ }{A colossal octagonal chamber of dark stone rises beneath an immense vaulted ceiling, its vast interior bathed in a steady, unexplained light. Four towering pillars stand prominently within the hall, their dark surfaces etched with elaborate runes that shimmer with a subdued green glow. Smooth blocks of dark stone form the floor, their carefully fitted surfaces adding to the austere grandeur of the architecture. Everything within the chamber seems to have been constructed on a scale far beyond ordinary purpose, giving the hall a distinctly imposing presence. }{Blackspire}{}{}{}{1.000}{}
+E {616}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {618}{s}{s}{4}{0}{}{1.000}{}{0.00}
+E {622}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {637}{n}{n}{1}{0}{}{1.000}{}{0.00}
+
+R {620}{0}{}{Blackspire Hall (e,w,n)}{ }{A colossal octagonal chamber of dark stone rises beneath an immense vaulted ceiling, its vast interior bathed in a steady, unexplained light. Four towering pillars stand prominently within the hall, their dark surfaces etched with elaborate runes that shimmer with a subdued green glow. Smooth blocks of dark stone form the floor, their carefully fitted surfaces adding to the austere grandeur of the architecture. Everything within the chamber seems to have been constructed on a scale far beyond ordinary purpose, giving the hall a distinctly imposing presence. }{Blackspire}{}{}{}{1.000}{}
+E {618}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {621}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {622}{n}{n}{1}{0}{}{1.000}{}{0.00}
+
+R {621}{0}{}{Blackspire Hall (e,w,n)}{ }{The enormous octagonal hall is fashioned entirely from dark stone, with smooth flagstones covering the floor and immense pillars reaching towards a distant vaulted ceiling. Faintly glowing green runes trace intricate patterns across the pillars, their soft radiance contrasting with the otherwise subdued surroundings. An even light fills the chamber, though no lamps, windows or other apparent sources can be found. There is something distinctly unnatural about the place, as though its very construction follows principles far removed from the ordinary world. }{Blackspire}{}{}{}{1.000}{}
+E {620}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {623}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {624}{n}{n}{1}{0}{}{1.000}{}{0.00}
+
+R {622}{0}{}{Blackspire Hall (e,w,n,s)}{ }{The enormous octagonal hall is fashioned entirely from dark stone, with smooth flagstones covering the floor and immense pillars reaching towards a distant vaulted ceiling. Faintly glowing green runes trace intricate patterns across the pillars, their soft radiance contrasting with the otherwise subdued surroundings. An even light fills the chamber, though no lamps, windows or other apparent sources can be found. There is something distinctly unnatural about the place, as though its very construction follows principles far removed from the ordinary world. }{Blackspire}{}{}{}{1.000}{}
+E {620}{s}{s}{4}{0}{}{1.000}{}{0.00}
+E {624}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {619}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {677}{n}{n}{1}{0}{}{1.000}{}{0.00}
+
+R {623}{0}{}{Blackspire Hall (e,w,n)}{ }{A colossal octagonal chamber of dark stone rises beneath an immense vaulted ceiling, its vast interior bathed in a steady, unexplained light. Four towering pillars stand prominently within the hall, their dark surfaces etched with elaborate runes that shimmer with a subdued green glow. Smooth blocks of dark stone form the floor, their carefully fitted surfaces adding to the austere grandeur of the architecture. Everything within the chamber seems to have been constructed on a scale far beyond ordinary purpose, giving the hall a distinctly imposing presence. }{Blackspire}{}{}{}{1.000}{}
+E {621}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {625}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {626}{n}{n}{1}{0}{}{1.000}{}{0.00}
+
+R {624}{0}{}{Blackspire Hall (e,w,n,s)}{ }{An immense octagonal hall stretches out before you, its dark stone walls rising high into a vaulted ceiling far above. The vast chamber is evenly illuminated by an unseen source, casting a muted light across the smooth stone blocks beneath you. Four enormous pillars of dark stone dominate the hall, their imposing surfaces adorned with intricate runes that glow faintly green, lending the chamber an unsettling, otherworldly presence. At the very centre of the hall stand two great portals, their shimmering surfaces revealing glimpses of the places beyond. One opens onto the exterior of the tower, offering a view of the world from which you entered, while the other provides passage to some distant part of the Blackspire. Despite the sheer scale of the chamber, an unnatural stillness hangs in the air, as though the tower itself is quietly watching those who enter. Despite the sheer scale of the chamber, an unnatural stillness hangs in the air, as though the tower itself is quietly watching those who enter. }{Blackspire}{}{}{}{1.000}{}
+E {621}{s}{s}{4}{0}{}{1.000}{}{0.00}
+E {676}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {622}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {626}{w}{w}{8}{0}{}{1.000}{}{0.00}
+
+R {625}{0}{}{Blackspire Hall (e,nw,n)}{ }{The enormous octagonal hall is fashioned entirely from dark stone, with smooth flagstones covering the floor and immense pillars reaching towards a distant vaulted ceiling. Faintly glowing green runes trace intricate patterns across the pillars, their soft radiance contrasting with the otherwise subdued surroundings. An even light fills the chamber, though no lamps, windows or other apparent sources can be found. There is something distinctly unnatural about the place, as though its very construction follows principles far removed from the ordinary world. }{Blackspire}{}{}{}{1.000}{}
+E {623}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {627}{nw}{nw}{9}{0}{}{1.000}{}{0.00}
+E {628}{n}{n}{1}{0}{}{1.000}{}{0.00}
+
+R {626}{0}{}{Blackspire Hall (e,w,n,s)}{ }{An immense octagonal hall of dark stone stretches beneath a soaring vaulted ceiling. The vast chamber is evenly illuminated by an unseen source, casting a soft, muted light across the smooth stone blocks that pave the floor. Four enormous pillars dominate the hall, their imposing surfaces adorned with intricate runes that glow with a faint green light. The dark stonework and unusual illumination lend the chamber an air of ancient mystery, while the sheer scale of the architecture speaks to the extraordinary purpose for which the Blackspire was built. }{Blackspire}{}{}{}{1.000}{}
+E {623}{s}{s}{4}{0}{}{1.000}{}{0.00}
+E {624}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {628}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {678}{n}{n}{1}{0}{}{1.000}{}{0.00}
+
+R {627}{0}{}{Blackspire Hall (se,e,nw,n)}{ }{An immense octagonal hall stretches out before you, its dark stone walls rising high into a vaulted ceiling far above. The vast chamber is evenly illuminated by an unseen source, casting a muted light across the smooth stone blocks beneath you. Four enormous pillars of dark stone dominate the hall, their imposing surfaces adorned with intricate runes that glow faintly green, lending the chamber an unsettling, otherworldly presence. At the very centre of the hall stand two great portals, their shimmering surfaces revealing glimpses of the places beyond. One opens onto the exterior of the tower, offering a view of the world from which you entered, while the other provides passage to some distant part of the Blackspire. Despite the sheer scale of the chamber, an unnatural stillness hangs in the air, as though the tower itself is quietly watching those who enter. Despite the sheer scale of the chamber, an unnatural stillness hangs in the air, as though the tower itself is quietly watching those who enter. }{Blackspire}{}{}{}{1.000}{}
+E {625}{se}{se}{6}{0}{}{1.000}{}{0.00}
+E {628}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {629}{nw}{nw}{9}{0}{}{1.000}{}{0.00}
+E {630}{n}{n}{1}{0}{}{1.000}{}{0.00}
+
+R {628}{0}{}{Blackspire Hall (e,w,n,s)}{ }{A colossal octagonal chamber of dark stone rises beneath an immense vaulted ceiling, its vast interior bathed in a steady, unexplained light. Four towering pillars stand prominently within the hall, their dark surfaces etched with elaborate runes that shimmer with a subdued green glow. Smooth blocks of dark stone form the floor, their carefully fitted surfaces adding to the austere grandeur of the architecture. Everything within the chamber seems to have been constructed on a scale far beyond ordinary purpose, giving the hall a distinctly imposing presence. }{Blackspire}{}{}{}{1.000}{}
+E {625}{s}{s}{4}{0}{}{1.000}{}{0.00}
+E {627}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {626}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {679}{n}{n}{1}{0}{}{1.000}{}{0.00}
+
+R {629}{0}{}{Blackspire Hall (se,e,nw,n)}{ }{A colossal octagonal chamber of dark stone rises beneath an immense vaulted ceiling, its vast interior bathed in a steady, unexplained light. Four towering pillars stand prominently within the hall, their dark surfaces etched with elaborate runes that shimmer with a subdued green glow. Smooth blocks of dark stone form the floor, their carefully fitted surfaces adding to the austere grandeur of the architecture. Everything within the chamber seems to have been constructed on a scale far beyond ordinary purpose, giving the hall a distinctly imposing presence. }{Blackspire}{}{}{}{1.000}{}
+E {627}{se}{se}{6}{0}{}{1.000}{}{0.00}
+E {630}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {631}{nw}{nw}{9}{0}{}{1.000}{}{0.00}
+E {632}{n}{n}{1}{0}{}{1.000}{}{0.00}
+
+R {630}{0}{}{Blackspire Hall (e,w,n,s)}{ }{A colossal octagonal chamber of dark stone rises beneath an immense vaulted ceiling, its vast interior bathed in a steady, unexplained light. Four towering pillars stand prominently within the hall, their dark surfaces etched with elaborate runes that shimmer with a subdued green glow. Smooth blocks of dark stone form the floor, their carefully fitted surfaces adding to the austere grandeur of the architecture. Everything within the chamber seems to have been constructed on a scale far beyond ordinary purpose, giving the hall a distinctly imposing presence. }{Blackspire}{}{}{}{1.000}{}
+E {627}{s}{s}{4}{0}{}{1.000}{}{0.00}
+E {629}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {658}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {679}{e}{e}{2}{0}{}{1.000}{}{0.00}
+
+R {631}{0}{}{Blackspire Hall (se,e,nw,n)}{ }{The enormous octagonal hall is fashioned entirely from dark stone, with smooth flagstones covering the floor and immense pillars reaching towards a distant vaulted ceiling. Faintly glowing green runes trace intricate patterns across the pillars, their soft radiance contrasting with the otherwise subdued surroundings. An even light fills the chamber, though no lamps, windows or other apparent sources can be found. There is something distinctly unnatural about the place, as though its very construction follows principles far removed from the ordinary world. }{Blackspire}{}{}{}{1.000}{}
+E {629}{se}{se}{6}{0}{}{1.000}{}{0.00}
+E {632}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {633}{nw}{nw}{9}{0}{}{1.000}{}{0.00}
+E {634}{n}{n}{1}{0}{}{1.000}{}{0.00}
+
+R {632}{0}{}{Blackspire Hall (se,e,nw,n)}{ }{An immense octagonal hall stretches out before you, its dark stone walls rising high into a vaulted ceiling far above. The vast chamber is evenly illuminated by an unseen source, casting a muted light across the smooth stone blocks beneath you. Four enormous pillars of dark stone dominate the hall, their imposing surfaces adorned with intricate runes that glow faintly green, lending the chamber an unsettling, otherworldly presence. At the very centre of the hall stand two great portals, their shimmering surfaces revealing glimpses of the places beyond. One opens onto the exterior of the tower, offering a view of the world from which you entered, while the other provides passage to some distant part of the Blackspire. Despite the sheer scale of the chamber, an unnatural stillness hangs in the air, as though the tower itself is quietly watching those who enter. Despite the sheer scale of the chamber, an unnatural stillness hangs in the air, as though the tower itself is quietly watching those who enter. }{Blackspire}{}{}{}{1.000}{}
+E {629}{s}{s}{4}{0}{}{1.000}{}{0.00}
+E {631}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {658}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {635}{n}{n}{1}{0}{}{1.000}{}{0.00}
+
+R {633}{0}{}{Blackspire Hall (se,e,n)}{ }{A colossal octagonal chamber of dark stone rises beneath an immense vaulted ceiling, its vast interior bathed in a steady, unexplained light. Four towering pillars stand prominently within the hall, their dark surfaces etched with elaborate runes that shimmer with a subdued green glow. Smooth blocks of dark stone form the floor, their carefully fitted surfaces adding to the austere grandeur of the architecture. Everything within the chamber seems to have been constructed on a scale far beyond ordinary purpose, giving the hall a distinctly imposing presence. }{Blackspire}{}{}{}{1.000}{}
+E {631}{se}{se}{6}{0}{}{1.000}{}{0.00}
+E {634}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {580}{n}{n}{1}{0}{}{1.000}{}{0.00}
+
+R {634}{0}{}{Blackspire Hall (se,e,nw,n)}{ }{The enormous octagonal hall is fashioned entirely from dark stone, with smooth flagstones covering the floor and immense pillars reaching towards a distant vaulted ceiling. Faintly glowing green runes trace intricate patterns across the pillars, their soft radiance contrasting with the otherwise subdued surroundings. An even light fills the chamber, though no lamps, windows or other apparent sources can be found. There is something distinctly unnatural about the place, as though its very construction follows principles far removed from the ordinary world. }{Blackspire}{}{}{}{1.000}{}
+E {631}{s}{s}{4}{0}{}{1.000}{}{0.00}
+E {633}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {578}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {635}{e}{e}{2}{0}{}{1.000}{}{0.00}
+
+R {635}{0}{}{Blackspire Hall (e,w,n,s)}{ }{A colossal octagonal chamber of dark stone rises beneath an immense vaulted ceiling, its vast interior bathed in a steady, unexplained light. Four towering pillars stand prominently within the hall, their dark surfaces etched with elaborate runes that shimmer with a subdued green glow. Smooth blocks of dark stone form the floor, their carefully fitted surfaces adding to the austere grandeur of the architecture. Everything within the chamber seems to have been constructed on a scale far beyond ordinary purpose, giving the hall a distinctly imposing presence. }{Blackspire}{}{}{}{1.000}{}
+E {575}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {636}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {632}{s}{s}{4}{0}{}{1.000}{}{0.00}
+E {634}{w}{w}{8}{0}{}{1.000}{}{0.00}
+
+R {636}{0}{}{Blackspire Hall (e,w,n,s)}{ }{The enormous octagonal hall is fashioned entirely from dark stone, with smooth flagstones covering the floor and immense pillars reaching towards a distant vaulted ceiling. Faintly glowing green runes trace intricate patterns across the pillars, their soft radiance contrasting with the otherwise subdued surroundings. An even light fills the chamber, though no lamps, windows or other apparent sources can be found. There is something distinctly unnatural about the place, as though its very construction follows principles far removed from the ordinary world. }{Blackspire}{}{}{}{1.000}{}
+E {572}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {635}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {658}{s}{s}{4}{0}{}{1.000}{}{0.00}
+
+R {637}{0}{}{Blackspire Hall (e,w,n,s)}{ }{The enormous octagonal hall is fashioned entirely from dark stone, with smooth flagstones covering the floor and immense pillars reaching towards a distant vaulted ceiling. Faintly glowing green runes trace intricate patterns across the pillars, their soft radiance contrasting with the otherwise subdued surroundings. An even light fills the chamber, though no lamps, windows or other apparent sources can be found. There is something distinctly unnatural about the place, as though its very construction follows principles far removed from the ordinary world. }{Blackspire}{}{}{}{1.000}{}
+E {619}{s}{s}{4}{0}{}{1.000}{}{0.00}
+E {617}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {677}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {645}{n}{n}{1}{0}{}{1.000}{}{0.00}
+
+R {638}{0}{}{Blackspire Hall (e,w,n,s)}{ }{An immense octagonal hall stretches out before you, its dark stone walls rising high into a vaulted ceiling far above. The vast chamber is evenly illuminated by an unseen source, casting a muted light across the smooth stone blocks beneath you. Four enormous pillars of dark stone dominate the hall, their imposing surfaces adorned with intricate runes that glow faintly green, lending the chamber an unsettling, otherworldly presence. At the very centre of the hall stand two great portals, their shimmering surfaces revealing glimpses of the places beyond. One opens onto the exterior of the tower, offering a view of the world from which you entered, while the other provides passage to some distant part of the Blackspire. Despite the sheer scale of the chamber, an unnatural stillness hangs in the air, as though the tower itself is quietly watching those who enter. Despite the sheer scale of the chamber, an unnatural stillness hangs in the air, as though the tower itself is quietly watching those who enter. }{Blackspire}{}{}{}{1.000}{}
+E {566}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {640}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {656}{s}{s}{4}{0}{}{1.000}{}{0.00}
+
+R {639}{0}{}{Blackspire Hall (e,w,n,s)}{ }{The enormous octagonal hall is fashioned entirely from dark stone, with smooth flagstones covering the floor and immense pillars reaching towards a distant vaulted ceiling. Faintly glowing green runes trace intricate patterns across the pillars, their soft radiance contrasting with the otherwise subdued surroundings. An even light fills the chamber, though no lamps, windows or other apparent sources can be found. There is something distinctly unnatural about the place, as though its very construction follows principles far removed from the ordinary world. }{Blackspire}{}{}{}{1.000}{}
+E {563}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {641}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {561}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {642}{s}{s}{4}{0}{}{1.000}{}{0.00}
+
+R {640}{0}{}{Blackspire Hall (e,w,n,s)}{ }{An immense octagonal hall of dark stone stretches beneath a soaring vaulted ceiling. The vast chamber is evenly illuminated by an unseen source, casting a soft, muted light across the smooth stone blocks that pave the floor. Four enormous pillars dominate the hall, their imposing surfaces adorned with intricate runes that glow with a faint green light. The dark stonework and unusual illumination lend the chamber an air of ancient mystery, while the sheer scale of the architecture speaks to the extraordinary purpose for which the Blackspire was built. }{Blackspire}{}{}{}{1.000}{}
+E {563}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {642}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {638}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {655}{s}{s}{4}{0}{}{1.000}{}{0.00}
+
+R {641}{0}{}{Blackspire Hall (e,w,n,s)}{ }{An immense octagonal hall of dark stone stretches beneath a soaring vaulted ceiling. The vast chamber is evenly illuminated by an unseen source, casting a soft, muted light across the smooth stone blocks that pave the floor. Four enormous pillars dominate the hall, their imposing surfaces adorned with intricate runes that glow with a faint green light. The dark stonework and unusual illumination lend the chamber an air of ancient mystery, while the sheer scale of the architecture speaks to the extraordinary purpose for which the Blackspire was built. }{Blackspire}{}{}{}{1.000}{}
+E {639}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {643}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {644}{n}{n}{1}{0}{}{1.000}{}{0.00}
+
+R {642}{0}{}{Blackspire Hall (e,w,n,s)}{ }{The enormous octagonal hall is fashioned entirely from dark stone, with smooth flagstones covering the floor and immense pillars reaching towards a distant vaulted ceiling. Faintly glowing green runes trace intricate patterns across the pillars, their soft radiance contrasting with the otherwise subdued surroundings. An even light fills the chamber, though no lamps, windows or other apparent sources can be found. There is something distinctly unnatural about the place, as though its very construction follows principles far removed from the ordinary world. }{Blackspire}{}{}{}{1.000}{}
+E {639}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {640}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {652}{s}{s}{4}{0}{}{1.000}{}{0.00}
+
+R {643}{0}{}{Blackspire Hall (e,w,n,s)}{ }{The enormous octagonal hall is fashioned entirely from dark stone, with smooth flagstones covering the floor and immense pillars reaching towards a distant vaulted ceiling. Faintly glowing green runes trace intricate patterns across the pillars, their soft radiance contrasting with the otherwise subdued surroundings. An even light fills the chamber, though no lamps, windows or other apparent sources can be found. There is something distinctly unnatural about the place, as though its very construction follows principles far removed from the ordinary world. }{Blackspire}{}{}{}{1.000}{}
+E {641}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {646}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {647}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {648}{s}{s}{4}{0}{}{1.000}{}{0.00}
+
+R {644}{0}{}{Blackspire Hall (e,w,n,s)}{ }{An immense octagonal hall stretches out before you, its dark stone walls rising high into a vaulted ceiling far above. The vast chamber is evenly illuminated by an unseen source, casting a muted light across the smooth stone blocks beneath you. Four enormous pillars of dark stone dominate the hall, their imposing surfaces adorned with intricate runes that glow faintly green, lending the chamber an unsettling, otherworldly presence. At the very centre of the hall stand two great portals, their shimmering surfaces revealing glimpses of the places beyond. One opens onto the exterior of the tower, offering a view of the world from which you entered, while the other provides passage to some distant part of the Blackspire. Despite the sheer scale of the chamber, an unnatural stillness hangs in the air, as though the tower itself is quietly watching those who enter. Despite the sheer scale of the chamber, an unnatural stillness hangs in the air, as though the tower itself is quietly watching those who enter. }{Blackspire}{}{}{}{1.000}{}
+E {641}{s}{s}{4}{0}{}{1.000}{}{0.00}
+E {666}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {647}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {561}{w}{w}{8}{0}{}{1.000}{}{0.00}
+
+R {645}{0}{}{Blackspire Hall (e,w,s)}{ }{A colossal octagonal chamber of dark stone rises beneath an immense vaulted ceiling, its vast interior bathed in a steady, unexplained light. Four towering pillars stand prominently within the hall, their dark surfaces etched with elaborate runes that shimmer with a subdued green glow. Smooth blocks of dark stone form the floor, their carefully fitted surfaces adding to the austere grandeur of the architecture. Everything within the chamber seems to have been constructed on a scale far beyond ordinary purpose, giving the hall a distinctly imposing presence. }{Blackspire}{}{}{}{1.000}{}
+E {637}{s}{s}{4}{0}{}{1.000}{}{0.00}
+E {651}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {652}{w}{w}{8}{0}{}{1.000}{}{0.00}
+
+R {646}{0}{}{Blackspire Hall (e,w,n,s)}{ }{The enormous octagonal hall is fashioned entirely from dark stone, with smooth flagstones covering the floor and immense pillars reaching towards a distant vaulted ceiling. Faintly glowing green runes trace intricate patterns across the pillars, their soft radiance contrasting with the otherwise subdued surroundings. An even light fills the chamber, though no lamps, windows or other apparent sources can be found. There is something distinctly unnatural about the place, as though its very construction follows principles far removed from the ordinary world. }{Blackspire}{}{}{}{1.000}{}
+E {643}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {610}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {649}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {650}{s}{s}{4}{0}{}{1.000}{}{0.00}
+
+R {647}{0}{}{Blackspire Hall (e,w,n,s)}{ }{The enormous octagonal hall is fashioned entirely from dark stone, with smooth flagstones covering the floor and immense pillars reaching towards a distant vaulted ceiling. Faintly glowing green runes trace intricate patterns across the pillars, their soft radiance contrasting with the otherwise subdued surroundings. An even light fills the chamber, though no lamps, windows or other apparent sources can be found. There is something distinctly unnatural about the place, as though its very construction follows principles far removed from the ordinary world. }{Blackspire}{}{}{}{1.000}{}
+E {643}{s}{s}{4}{0}{}{1.000}{}{0.00}
+E {668}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {649}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {644}{w}{w}{8}{0}{}{1.000}{}{0.00}
+
+R {648}{0}{}{Blackspire Hall (e,n,s)}{ }{The enormous octagonal hall is fashioned entirely from dark stone, with smooth flagstones covering the floor and immense pillars reaching towards a distant vaulted ceiling. Faintly glowing green runes trace intricate patterns across the pillars, their soft radiance contrasting with the otherwise subdued surroundings. An even light fills the chamber, though no lamps, windows or other apparent sources can be found. There is something distinctly unnatural about the place, as though its very construction follows principles far removed from the ordinary world. }{Blackspire}{}{}{}{1.000}{}
+E {643}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {650}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {651}{s}{s}{4}{0}{}{1.000}{}{0.00}
+
+R {649}{0}{}{Blackspire Hall (e,w,n,s)}{ }{The enormous octagonal hall is fashioned entirely from dark stone, with smooth flagstones covering the floor and immense pillars reaching towards a distant vaulted ceiling. Faintly glowing green runes trace intricate patterns across the pillars, their soft radiance contrasting with the otherwise subdued surroundings. An even light fills the chamber, though no lamps, windows or other apparent sources can be found. There is something distinctly unnatural about the place, as though its very construction follows principles far removed from the ordinary world. }{Blackspire}{}{}{}{1.000}{}
+E {646}{s}{s}{4}{0}{}{1.000}{}{0.00}
+E {670}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {647}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {608}{e}{e}{2}{0}{}{1.000}{}{0.00}
+
+R {650}{0}{}{Blackspire Hall (e,w,n,s)}{ }{An immense octagonal hall stretches out before you, its dark stone walls rising high into a vaulted ceiling far above. The vast chamber is evenly illuminated by an unseen source, casting a muted light across the smooth stone blocks beneath you. Four enormous pillars of dark stone dominate the hall, their imposing surfaces adorned with intricate runes that glow faintly green, lending the chamber an unsettling, otherworldly presence. At the very centre of the hall stand two great portals, their shimmering surfaces revealing glimpses of the places beyond. One opens onto the exterior of the tower, offering a view of the world from which you entered, while the other provides passage to some distant part of the Blackspire. Despite the sheer scale of the chamber, an unnatural stillness hangs in the air, as though the tower itself is quietly watching those who enter. Despite the sheer scale of the chamber, an unnatural stillness hangs in the air, as though the tower itself is quietly watching those who enter. }{Blackspire}{}{}{}{1.000}{}
+E {646}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {613}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {648}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {615}{s}{s}{4}{0}{}{1.000}{}{0.00}
+
+R {651}{0}{}{Blackspire Hall (e,w,n,s)}{ }{A colossal octagonal chamber of dark stone rises beneath an immense vaulted ceiling, its vast interior bathed in a steady, unexplained light. Four towering pillars stand prominently within the hall, their dark surfaces etched with elaborate runes that shimmer with a subdued green glow. Smooth blocks of dark stone form the floor, their carefully fitted surfaces adding to the austere grandeur of the architecture. Everything within the chamber seems to have been constructed on a scale far beyond ordinary purpose, giving the hall a distinctly imposing presence. }{Blackspire}{}{}{}{1.000}{}
+E {645}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {615}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {648}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {617}{s}{s}{4}{0}{}{1.000}{}{0.00}
+
+R {652}{0}{}{Blackspire Hall (e,w,n,s)}{ }{The enormous octagonal hall is fashioned entirely from dark stone, with smooth flagstones covering the floor and immense pillars reaching towards a distant vaulted ceiling. Faintly glowing green runes trace intricate patterns across the pillars, their soft radiance contrasting with the otherwise subdued surroundings. An even light fills the chamber, though no lamps, windows or other apparent sources can be found. There is something distinctly unnatural about the place, as though its very construction follows principles far removed from the ordinary world. }{Blackspire}{}{}{}{1.000}{}
+E {645}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {655}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {642}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {677}{s}{s}{4}{0}{}{1.000}{}{0.00}
+
+R {653}{0}{}{Blackspire Hall (e,w,n,s)}{ }{A colossal octagonal chamber of dark stone rises beneath an immense vaulted ceiling, its vast interior bathed in a steady, unexplained light. Four towering pillars stand prominently within the hall, their dark surfaces etched with elaborate runes that shimmer with a subdued green glow. Smooth blocks of dark stone form the floor, their carefully fitted surfaces adding to the austere grandeur of the architecture. Everything within the chamber seems to have been constructed on a scale far beyond ordinary purpose, giving the hall a distinctly imposing presence. }{Blackspire}{}{}{}{1.000}{}
+E {660}{s}{s}{4}{0}{}{1.000}{}{0.00}
+E {654}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {584}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {586}{n}{n}{1}{0}{}{1.000}{}{0.00}
+
+R {654}{0}{}{Blackspire Hall (e,w,n)}{ }{An immense octagonal hall of dark stone stretches beneath a soaring vaulted ceiling. The vast chamber is evenly illuminated by an unseen source, casting a soft, muted light across the smooth stone blocks that pave the floor. Four enormous pillars dominate the hall, their imposing surfaces adorned with intricate runes that glow with a faint green light. The dark stonework and unusual illumination lend the chamber an air of ancient mystery, while the sheer scale of the architecture speaks to the extraordinary purpose for which the Blackspire was built. }{Blackspire}{}{}{}{1.000}{}
+E {653}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {680}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {681}{n}{n}{1}{0}{}{1.000}{}{0.00}
+
+R {655}{0}{}{Blackspire Hall (e,w,n,s)}{ }{A colossal octagonal chamber of dark stone rises beneath an immense vaulted ceiling, its vast interior bathed in a steady, unexplained light. Four towering pillars stand prominently within the hall, their dark surfaces etched with elaborate runes that shimmer with a subdued green glow. Smooth blocks of dark stone form the floor, their carefully fitted surfaces adding to the austere grandeur of the architecture. Everything within the chamber seems to have been constructed on a scale far beyond ordinary purpose, giving the hall a distinctly imposing presence. }{Blackspire}{}{}{}{1.000}{}
+E {640}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {656}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {676}{s}{s}{4}{0}{}{1.000}{}{0.00}
+E {652}{e}{e}{2}{0}{}{1.000}{}{0.00}
+
+R {656}{0}{}{Blackspire Hall (e,w,n,s)}{ }{An immense octagonal hall of dark stone stretches beneath a soaring vaulted ceiling. The vast chamber is evenly illuminated by an unseen source, casting a soft, muted light across the smooth stone blocks that pave the floor. Four enormous pillars dominate the hall, their imposing surfaces adorned with intricate runes that glow with a faint green light. The dark stonework and unusual illumination lend the chamber an air of ancient mystery, while the sheer scale of the architecture speaks to the extraordinary purpose for which the Blackspire was built. }{Blackspire}{}{}{}{1.000}{}
+E {638}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {655}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {678}{s}{s}{4}{0}{}{1.000}{}{0.00}
+E {657}{w}{w}{8}{0}{}{1.000}{}{0.00}
+
+R {657}{0}{}{Blackspire Hall (e,w,n,s)}{ }{A colossal octagonal chamber of dark stone rises beneath an immense vaulted ceiling, its vast interior bathed in a steady, unexplained light. Four towering pillars stand prominently within the hall, their dark surfaces etched with elaborate runes that shimmer with a subdued green glow. Smooth blocks of dark stone form the floor, their carefully fitted surfaces adding to the austere grandeur of the architecture. Everything within the chamber seems to have been constructed on a scale far beyond ordinary purpose, giving the hall a distinctly imposing presence. }{Blackspire}{}{}{}{1.000}{}
+E {658}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {679}{s}{s}{4}{0}{}{1.000}{}{0.00}
+E {656}{e}{e}{2}{0}{}{1.000}{}{0.00}
+
+R {658}{0}{}{Blackspire Hall (e,w,n,s)}{ }{An immense octagonal hall of dark stone stretches beneath a soaring vaulted ceiling. The vast chamber is evenly illuminated by an unseen source, casting a soft, muted light across the smooth stone blocks that pave the floor. Four enormous pillars dominate the hall, their imposing surfaces adorned with intricate runes that glow with a faint green light. The dark stonework and unusual illumination lend the chamber an air of ancient mystery, while the sheer scale of the architecture speaks to the extraordinary purpose for which the Blackspire was built. }{Blackspire}{}{}{}{1.000}{}
+E {636}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {657}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {632}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {630}{s}{s}{4}{0}{}{1.000}{}{0.00}
+
+R {659}{0}{}{Blackspire Hall (e,w,n,s)}{ }{The enormous octagonal hall is fashioned entirely from dark stone, with smooth flagstones covering the floor and immense pillars reaching towards a distant vaulted ceiling. Faintly glowing green runes trace intricate patterns across the pillars, their soft radiance contrasting with the otherwise subdued surroundings. An even light fills the chamber, though no lamps, windows or other apparent sources can be found. There is something distinctly unnatural about the place, as though its very construction follows principles far removed from the ordinary world. }{Blackspire}{}{}{}{1.000}{}
+E {574}{s}{s}{4}{0}{}{1.000}{}{0.00}
+E {660}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {582}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {584}{n}{n}{1}{0}{}{1.000}{}{0.00}
+
+R {660}{0}{}{Blackspire Hall (e,w,n,s)}{ }{An immense octagonal hall stretches out before you, its dark stone walls rising high into a vaulted ceiling far above. The vast chamber is evenly illuminated by an unseen source, casting a muted light across the smooth stone blocks beneath you. Four enormous pillars of dark stone dominate the hall, their imposing surfaces adorned with intricate runes that glow faintly green, lending the chamber an unsettling, otherworldly presence. At the very centre of the hall stand two great portals, their shimmering surfaces revealing glimpses of the places beyond. One opens onto the exterior of the tower, offering a view of the world from which you entered, while the other provides passage to some distant part of the Blackspire. Despite the sheer scale of the chamber, an unnatural stillness hangs in the air, as though the tower itself is quietly watching those who enter. Despite the sheer scale of the chamber, an unnatural stillness hangs in the air, as though the tower itself is quietly watching those who enter. }{Blackspire}{}{}{}{1.000}{}
+E {571}{s}{s}{4}{0}{}{1.000}{}{0.00}
+E {659}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {653}{n}{n}{1}{0}{}{1.000}{}{0.00}
+
+R {661}{0}{<238>}{Northern Warehouses (w)}{W}{A boring an empty room (Gloomrest Style) }{Gloomrest}{}{inn}{}{1.000}{}
+E {147}{w}{w}{8}{0}{}{1.000}{}{0.00}
+
+R {662}{0}{}{Blackspire Hall (e,w,n,s)}{ }{The enormous octagonal hall is fashioned entirely from dark stone, with smooth flagstones covering the floor and immense pillars reaching towards a distant vaulted ceiling. Faintly glowing green runes trace intricate patterns across the pillars, their soft radiance contrasting with the otherwise subdued surroundings. An even light fills the chamber, though no lamps, windows or other apparent sources can be found. There is something distinctly unnatural about the place, as though its very construction follows principles far removed from the ordinary world. }{Blackspire}{}{}{}{1.000}{}
+E {565}{s}{s}{4}{0}{}{1.000}{}{0.00}
+E {664}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {680}{n}{n}{1}{0}{}{1.000}{}{0.00}
+
+R {663}{0}{}{Blackspire Hall (e,w,n,s)}{ }{The enormous octagonal hall is fashioned entirely from dark stone, with smooth flagstones covering the floor and immense pillars reaching towards a distant vaulted ceiling. Faintly glowing green runes trace intricate patterns across the pillars, their soft radiance contrasting with the otherwise subdued surroundings. An even light fills the chamber, though no lamps, windows or other apparent sources can be found. There is something distinctly unnatural about the place, as though its very construction follows principles far removed from the ordinary world. }{Blackspire}{}{}{}{1.000}{}
+E {562}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {666}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {667}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {561}{s}{s}{4}{0}{}{1.000}{}{0.00}
+
+R {664}{0}{}{Blackspire Hall (e,w,n,s)}{ }{A colossal octagonal chamber of dark stone rises beneath an immense vaulted ceiling, its vast interior bathed in a steady, unexplained light. Four towering pillars stand prominently within the hall, their dark surfaces etched with elaborate runes that shimmer with a subdued green glow. Smooth blocks of dark stone form the floor, their carefully fitted surfaces adding to the austere grandeur of the architecture. Everything within the chamber seems to have been constructed on a scale far beyond ordinary purpose, giving the hall a distinctly imposing presence. }{Blackspire}{}{}{}{1.000}{}
+E {562}{s}{s}{4}{0}{}{1.000}{}{0.00}
+E {667}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {662}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {675}{n}{n}{1}{0}{}{1.000}{}{0.00}
+
+R {665}{0}{<118>}{}{ }{}{}{}{}{}{1.000}{}
+
+R {666}{0}{}{Blackspire Hall (e,w,n,s)}{ }{A colossal octagonal chamber of dark stone rises beneath an immense vaulted ceiling, its vast interior bathed in a steady, unexplained light. Four towering pillars stand prominently within the hall, their dark surfaces etched with elaborate runes that shimmer with a subdued green glow. Smooth blocks of dark stone form the floor, their carefully fitted surfaces adding to the austere grandeur of the architecture. Everything within the chamber seems to have been constructed on a scale far beyond ordinary purpose, giving the hall a distinctly imposing presence. }{Blackspire}{}{}{}{1.000}{}
+E {663}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {668}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {644}{s}{s}{4}{0}{}{1.000}{}{0.00}
+
+R {667}{0}{}{Blackspire Hall (e,w,n,s)}{ }{The enormous octagonal hall is fashioned entirely from dark stone, with smooth flagstones covering the floor and immense pillars reaching towards a distant vaulted ceiling. Faintly glowing green runes trace intricate patterns across the pillars, their soft radiance contrasting with the otherwise subdued surroundings. An even light fills the chamber, though no lamps, windows or other apparent sources can be found. There is something distinctly unnatural about the place, as though its very construction follows principles far removed from the ordinary world. }{Blackspire}{}{}{}{1.000}{}
+E {663}{s}{s}{4}{0}{}{1.000}{}{0.00}
+E {664}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {674}{n}{n}{1}{0}{}{1.000}{}{0.00}
+
+R {668}{0}{}{Blackspire Hall (e,w,n,s)}{ }{A colossal octagonal chamber of dark stone rises beneath an immense vaulted ceiling, its vast interior bathed in a steady, unexplained light. Four towering pillars stand prominently within the hall, their dark surfaces etched with elaborate runes that shimmer with a subdued green glow. Smooth blocks of dark stone form the floor, their carefully fitted surfaces adding to the austere grandeur of the architecture. Everything within the chamber seems to have been constructed on a scale far beyond ordinary purpose, giving the hall a distinctly imposing presence. }{Blackspire}{}{}{}{1.000}{}
+E {666}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {670}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {671}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {647}{s}{s}{4}{0}{}{1.000}{}{0.00}
+
+R {669}{0}{<168>}{North Barbican (n,s)}{<168>[<278>?<168>]<088>}{A boring an empty room (Gloomrest Style) }{Gloomrest}{}{areaexit}{}{1.000}{}
+E {126}{s}{s}{4}{0}{}{1.000}{}{0.00}
+E {687}{n}{n}{1}{0}{}{1.000}{}{0.00}
+
+R {670}{0}{}{Blackspire Hall (e,w,n,s)}{ }{A colossal octagonal chamber of dark stone rises beneath an immense vaulted ceiling, its vast interior bathed in a steady, unexplained light. Four towering pillars stand prominently within the hall, their dark surfaces etched with elaborate runes that shimmer with a subdued green glow. Smooth blocks of dark stone form the floor, their carefully fitted surfaces adding to the austere grandeur of the architecture. Everything within the chamber seems to have been constructed on a scale far beyond ordinary purpose, giving the hall a distinctly imposing presence. }{Blackspire}{}{}{}{1.000}{}
+E {668}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {606}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {672}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {649}{s}{s}{4}{0}{}{1.000}{}{0.00}
+
+R {671}{0}{}{Blackspire Hall (e,w,n,s)}{ }{An immense octagonal hall stretches out before you, its dark stone walls rising high into a vaulted ceiling far above. The vast chamber is evenly illuminated by an unseen source, casting a muted light across the smooth stone blocks beneath you. Four enormous pillars of dark stone dominate the hall, their imposing surfaces adorned with intricate runes that glow faintly green, lending the chamber an unsettling, otherworldly presence. At the very centre of the hall stand two great portals, their shimmering surfaces revealing glimpses of the places beyond. One opens onto the exterior of the tower, offering a view of the world from which you entered, while the other provides passage to some distant part of the Blackspire. Despite the sheer scale of the chamber, an unnatural stillness hangs in the air, as though the tower itself is quietly watching those who enter. Despite the sheer scale of the chamber, an unnatural stillness hangs in the air, as though the tower itself is quietly watching those who enter. }{Blackspire}{}{}{}{1.000}{}
+E {668}{s}{s}{4}{0}{}{1.000}{}{0.00}
+E {672}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {673}{n}{n}{1}{0}{}{1.000}{}{0.00}
+
+R {672}{0}{}{Blackspire Hall (e,w,n,s)}{ }{The enormous octagonal hall is fashioned entirely from dark stone, with smooth flagstones covering the floor and immense pillars reaching towards a distant vaulted ceiling. Faintly glowing green runes trace intricate patterns across the pillars, their soft radiance contrasting with the otherwise subdued surroundings. An even light fills the chamber, though no lamps, windows or other apparent sources can be found. There is something distinctly unnatural about the place, as though its very construction follows principles far removed from the ordinary world. }{Blackspire}{}{}{}{1.000}{}
+E {670}{s}{s}{4}{0}{}{1.000}{}{0.00}
+E {604}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {671}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {602}{n}{n}{1}{0}{}{1.000}{}{0.00}
+
+R {673}{0}{}{Blackspire Hall (e,n,s)}{ }{An immense octagonal hall of dark stone stretches beneath a soaring vaulted ceiling. The vast chamber is evenly illuminated by an unseen source, casting a soft, muted light across the smooth stone blocks that pave the floor. Four enormous pillars dominate the hall, their imposing surfaces adorned with intricate runes that glow with a faint green light. The dark stonework and unusual illumination lend the chamber an air of ancient mystery, while the sheer scale of the architecture speaks to the extraordinary purpose for which the Blackspire was built. }{Blackspire}{}{}{}{1.000}{}
+E {671}{s}{s}{4}{0}{}{1.000}{}{0.00}
+E {686}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {602}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {600}{n}{n}{1}{0}{}{1.000}{}{0.00}
+
+R {674}{0}{}{Blackspire Hall (w,n,s)}{ }{The enormous octagonal hall is fashioned entirely from dark stone, with smooth flagstones covering the floor and immense pillars reaching towards a distant vaulted ceiling. Faintly glowing green runes trace intricate patterns across the pillars, their soft radiance contrasting with the otherwise subdued surroundings. An even light fills the chamber, though no lamps, windows or other apparent sources can be found. There is something distinctly unnatural about the place, as though its very construction follows principles far removed from the ordinary world. }{Blackspire}{}{}{}{1.000}{}
+E {667}{s}{s}{4}{0}{}{1.000}{}{0.00}
+E {684}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {686}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {675}{w}{w}{8}{0}{}{1.000}{}{0.00}
+
+R {675}{0}{}{Blackspire Hall (e,w,n,s)}{ }{An immense octagonal hall of dark stone stretches beneath a soaring vaulted ceiling. The vast chamber is evenly illuminated by an unseen source, casting a soft, muted light across the smooth stone blocks that pave the floor. Four enormous pillars dominate the hall, their imposing surfaces adorned with intricate runes that glow with a faint green light. The dark stonework and unusual illumination lend the chamber an air of ancient mystery, while the sheer scale of the architecture speaks to the extraordinary purpose for which the Blackspire was built. }{Blackspire}{}{}{}{1.000}{}
+E {664}{s}{s}{4}{0}{}{1.000}{}{0.00}
+E {683}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {680}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {674}{e}{e}{2}{0}{}{1.000}{}{0.00}
+
+R {676}{0}{}{Blackspire Hall (e,w,n,s)}{ }{An immense octagonal hall stretches out before you, its dark stone walls rising high into a vaulted ceiling far above. The vast chamber is evenly illuminated by an unseen source, casting a muted light across the smooth stone blocks beneath you. Four enormous pillars of dark stone dominate the hall, their imposing surfaces adorned with intricate runes that glow faintly green, lending the chamber an unsettling, otherworldly presence. At the very centre of the hall stand two great portals, their shimmering surfaces revealing glimpses of the places beyond. One opens onto the exterior of the tower, offering a view of the world from which you entered, while the other provides passage to some distant part of the Blackspire. Despite the sheer scale of the chamber, an unnatural stillness hangs in the air, as though the tower itself is quietly watching those who enter. Despite the sheer scale of the chamber, an unnatural stillness hangs in the air, as though the tower itself is quietly watching those who enter. }{Blackspire}{}{}{}{1.000}{}
+E {655}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {677}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {678}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {624}{s}{s}{4}{0}{}{1.000}{}{0.00}
+
+R {677}{0}{}{Blackspire Hall (e,w,n,s)}{ }{A colossal octagonal chamber of dark stone rises beneath an immense vaulted ceiling, its vast interior bathed in a steady, unexplained light. Four towering pillars stand prominently within the hall, their dark surfaces etched with elaborate runes that shimmer with a subdued green glow. Smooth blocks of dark stone form the floor, their carefully fitted surfaces adding to the austere grandeur of the architecture. Everything within the chamber seems to have been constructed on a scale far beyond ordinary purpose, giving the hall a distinctly imposing presence. }{Blackspire}{}{}{}{1.000}{}
+E {676}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {622}{s}{s}{4}{0}{}{1.000}{}{0.00}
+E {637}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {652}{n}{n}{1}{0}{}{1.000}{}{0.00}
+
+R {678}{0}{}{Blackspire Hall (e,w,n,s)}{ }{An immense octagonal hall of dark stone stretches beneath a soaring vaulted ceiling. The vast chamber is evenly illuminated by an unseen source, casting a soft, muted light across the smooth stone blocks that pave the floor. Four enormous pillars dominate the hall, their imposing surfaces adorned with intricate runes that glow with a faint green light. The dark stonework and unusual illumination lend the chamber an air of ancient mystery, while the sheer scale of the architecture speaks to the extraordinary purpose for which the Blackspire was built. }{Blackspire}{}{}{}{1.000}{}
+E {676}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {626}{s}{s}{4}{0}{}{1.000}{}{0.00}
+E {679}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {656}{n}{n}{1}{0}{}{1.000}{}{0.00}
+
+R {679}{0}{}{Blackspire Hall (e,w,n,s)}{ }{A colossal octagonal chamber of dark stone rises beneath an immense vaulted ceiling, its vast interior bathed in a steady, unexplained light. Four towering pillars stand prominently within the hall, their dark surfaces etched with elaborate runes that shimmer with a subdued green glow. Smooth blocks of dark stone form the floor, their carefully fitted surfaces adding to the austere grandeur of the architecture. Everything within the chamber seems to have been constructed on a scale far beyond ordinary purpose, giving the hall a distinctly imposing presence. }{Blackspire}{}{}{}{1.000}{}
+E {628}{s}{s}{4}{0}{}{1.000}{}{0.00}
+E {630}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {678}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {657}{n}{n}{1}{0}{}{1.000}{}{0.00}
+
+R {680}{0}{}{Blackspire Hall (e,w,n,s)}{ }{The enormous octagonal hall is fashioned entirely from dark stone, with smooth flagstones covering the floor and immense pillars reaching towards a distant vaulted ceiling. Faintly glowing green runes trace intricate patterns across the pillars, their soft radiance contrasting with the otherwise subdued surroundings. An even light fills the chamber, though no lamps, windows or other apparent sources can be found. There is something distinctly unnatural about the place, as though its very construction follows principles far removed from the ordinary world. }{Blackspire}{}{}{}{1.000}{}
+E {654}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {682}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {662}{s}{s}{4}{0}{}{1.000}{}{0.00}
+E {675}{e}{e}{2}{0}{}{1.000}{}{0.00}
+
+R {681}{0}{}{Blackspire Hall (e,w,n,s)}{ }{An immense octagonal hall of dark stone stretches beneath a soaring vaulted ceiling. The vast chamber is evenly illuminated by an unseen source, casting a soft, muted light across the smooth stone blocks that pave the floor. Four enormous pillars dominate the hall, their imposing surfaces adorned with intricate runes that glow with a faint green light. The dark stonework and unusual illumination lend the chamber an air of ancient mystery, while the sheer scale of the architecture speaks to the extraordinary purpose for which the Blackspire was built. }{Blackspire}{}{}{}{1.000}{}
+E {654}{s}{s}{4}{0}{}{1.000}{}{0.00}
+E {682}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {586}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {588}{n}{n}{1}{0}{}{1.000}{}{0.00}
+
+R {682}{0}{}{Blackspire Hall (e,w,n,s)}{ }{A colossal octagonal chamber of dark stone rises beneath an immense vaulted ceiling, its vast interior bathed in a steady, unexplained light. Four towering pillars stand prominently within the hall, their dark surfaces etched with elaborate runes that shimmer with a subdued green glow. Smooth blocks of dark stone form the floor, their carefully fitted surfaces adding to the austere grandeur of the architecture. Everything within the chamber seems to have been constructed on a scale far beyond ordinary purpose, giving the hall a distinctly imposing presence. }{Blackspire}{}{}{}{1.000}{}
+E {681}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {683}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {592}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {680}{s}{s}{4}{0}{}{1.000}{}{0.00}
+
+R {683}{0}{}{Blackspire Hall (e,w,n,s)}{ }{An immense octagonal hall of dark stone stretches beneath a soaring vaulted ceiling. The vast chamber is evenly illuminated by an unseen source, casting a soft, muted light across the smooth stone blocks that pave the floor. Four enormous pillars dominate the hall, their imposing surfaces adorned with intricate runes that glow with a faint green light. The dark stonework and unusual illumination lend the chamber an air of ancient mystery, while the sheer scale of the architecture speaks to the extraordinary purpose for which the Blackspire was built. }{Blackspire}{}{}{}{1.000}{}
+E {682}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {684}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {594}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {675}{s}{s}{4}{0}{}{1.000}{}{0.00}
+
+R {684}{0}{}{Blackspire Hall (e,w,n,s)}{ }{An immense octagonal hall stretches out before you, its dark stone walls rising high into a vaulted ceiling far above. The vast chamber is evenly illuminated by an unseen source, casting a muted light across the smooth stone blocks beneath you. Four enormous pillars of dark stone dominate the hall, their imposing surfaces adorned with intricate runes that glow faintly green, lending the chamber an unsettling, otherworldly presence. At the very centre of the hall stand two great portals, their shimmering surfaces revealing glimpses of the places beyond. One opens onto the exterior of the tower, offering a view of the world from which you entered, while the other provides passage to some distant part of the Blackspire. Despite the sheer scale of the chamber, an unnatural stillness hangs in the air, as though the tower itself is quietly watching those who enter. Despite the sheer scale of the chamber, an unnatural stillness hangs in the air, as though the tower itself is quietly watching those who enter. }{Blackspire}{}{}{}{1.000}{}
+E {683}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {685}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {596}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {674}{s}{s}{4}{0}{}{1.000}{}{0.00}
+
+R {685}{0}{}{Blackspire Hall (e,w,n,s)}{ }{An immense octagonal hall stretches out before you, its dark stone walls rising high into a vaulted ceiling far above. The vast chamber is evenly illuminated by an unseen source, casting a muted light across the smooth stone blocks beneath you. Four enormous pillars of dark stone dominate the hall, their imposing surfaces adorned with intricate runes that glow faintly green, lending the chamber an unsettling, otherworldly presence. At the very centre of the hall stand two great portals, their shimmering surfaces revealing glimpses of the places beyond. One opens onto the exterior of the tower, offering a view of the world from which you entered, while the other provides passage to some distant part of the Blackspire. Despite the sheer scale of the chamber, an unnatural stillness hangs in the air, as though the tower itself is quietly watching those who enter. Despite the sheer scale of the chamber, an unnatural stillness hangs in the air, as though the tower itself is quietly watching those who enter. }{Blackspire}{}{}{}{1.000}{}
+E {684}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {600}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {598}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {686}{s}{s}{4}{0}{}{1.000}{}{0.00}
+
+R {686}{0}{}{Blackspire Hall (e,w,n)}{ }{An immense octagonal hall stretches out before you, its dark stone walls rising high into a vaulted ceiling far above. The vast chamber is evenly illuminated by an unseen source, casting a muted light across the smooth stone blocks beneath you. Four enormous pillars of dark stone dominate the hall, their imposing surfaces adorned with intricate runes that glow faintly green, lending the chamber an unsettling, otherworldly presence. At the very centre of the hall stand two great portals, their shimmering surfaces revealing glimpses of the places beyond. One opens onto the exterior of the tower, offering a view of the world from which you entered, while the other provides passage to some distant part of the Blackspire. Despite the sheer scale of the chamber, an unnatural stillness hangs in the air, as though the tower itself is quietly watching those who enter. Despite the sheer scale of the chamber, an unnatural stillness hangs in the air, as though the tower itself is quietly watching those who enter. }{Blackspire}{}{}{}{1.000}{}
+E {685}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {673}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {674}{w}{w}{8}{0}{}{1.000}{}{0.00}
+
+R {687}{0}{}{Outer Gates (s)}{ }{A boring an empty room (Gloomrest Style) }{Gloomrest}{}{}{}{1.000}{}
+E {669}{s}{s}{4}{0}{}{1.000}{}{0.00}
+
+R {688}{0}{<168>}{South Barbican (s,n)}{<168>[<278>?<168>]<088>}{A boring an empty room (Gloomrest Style) }{Gloomrest}{}{areaexit}{}{1.000}{}
+E {155}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {689}{s}{s}{4}{0}{}{1.000}{}{0.00}
+
+R {689}{0}{}{Outer Gates (n)}{ }{A boring an empty room (Gloomrest Style) }{Gloomrest}{}{}{}{1.000}{}
+E {688}{n}{n}{1}{0}{}{1.000}{}{0.00}
+
+R {690}{1024}{<168>}{Cathedral of Light Entrance (w,s,n)}{<168>[<278>?<168>]<088>}{The entrance opens into a lofty narthex of dark grey stone, its vaulted ceiling supported by massive carved piers. The great doorway to the west leads back towards the city, while the narthex stretches north and south. Coloured glass and finely worked stone lend quiet splendour to the threshold. }{Gloomrest}{col}{areaexit}{}{1.000}{}
+E {692}{s}{s}{4}{0}{}{1.000}{}{0.00}
+E {693}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {11}{out}{out}{0}{0}{}{1.000}{}{0.00}
+
+R {691}{0}{<268>}{Cathedral of Light North Aisle (w,e,s)}{<268>[ ]<088>}{The north aisle begins beneath a tall arch east of the narthex. Massive pillars divide the passage from the nave to the south, where rows of wooden pews fill the open floor. The dark grey stone is finely carved, and coloured glass glimmers high above the long aisle as it continues east. }{Gloomrest}{}{hallway}{}{1.000}{}
+E {693}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {694}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {695}{s}{s}{4}{0}{}{1.000}{}{0.00}
+
+R {692}{0}{<268>}{Cathedral of Light Narthex (e,n)}{<268>[ ]<088>}{The southern end of the narthex stands beneath one of the cathedral's great spires. Heavy piers support the high vault, their dark stone carved with delicate bands of leaves and rays. An arch opens east into the south aisle, while the entrance hall extends north across the smooth flagstones. }{Gloomrest}{}{hallway}{}{1.000}{}
+E {690}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {718}{e}{e}{2}{0}{}{1.000}{}{0.00}
+
+R {693}{0}{<268>}{Cathedral of Light Narthex (e,s)}{<268>[ ]<088>}{The northern end of the narthex lies beneath the great weight of a spire, its ceiling rising in a web of stone ribs. Carved mouldings frame the arch to the north aisle to the east, and the entrance hall continues south. The dark floor is worn smooth where generations have passed beneath the high vault. }{Gloomrest}{}{hallway}{}{1.000}{}
+E {690}{s}{s}{4}{0}{}{1.000}{}{0.00}
+E {691}{e}{e}{2}{0}{}{1.000}{}{0.00}
+
+R {694}{0}{<268>}{Cathedral of Light North Aisle (w,e,s)}{<268>[ ]<088>}{A row of dark stone pillars carries the vaulted roof above the north aisle. Their bases are smooth with age, while delicate carvings climb towards the arches overhead. The aisle runs east and west beside the congregation's wooden pews, with an opening into the nave to the south. }{Gloomrest}{}{hallway}{}{1.000}{}
+E {691}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {696}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {697}{s}{s}{4}{0}{}{1.000}{}{0.00}
+
+R {695}{0}{}{Cathedral of Light Nave (s,n)}{ }{Rows of wooden pews occupy the western part of the nave, their backs facing the narthex. The vast ceiling rises above them in intersecting vaults, supported by dark stone pillars on either side. Arches open into the north and south aisles beside the ends of the pews. }{Gloomrest}{}{}{}{1.000}{}
+E {691}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {718}{s}{s}{4}{0}{}{1.000}{}{0.00}
+
+R {696}{0}{<268>}{Cathedral of Light North Aisle (w,e,s)}{<268>[ ]<088>}{The north aisle runs between the outer wall and the great arches of the nave. Tall stained glass windows rise above the dark stone, their patterned panes adding colour to the austere interior. To the south, orderly rows of wooden pews face towards the eastern end of the cathedral. }{Gloomrest}{}{hallway}{}{1.000}{}
+E {694}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {698}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {699}{s}{s}{4}{0}{}{1.000}{}{0.00}
+
+R {697}{0}{}{Cathedral of Light Nave (s,n)}{ }{The heart of the nave is filled with orderly rows of wooden pews, their surfaces polished by long use. Great pillars flank the congregation's space and carry the high vaulted roof. Beyond the arches on both sides, the north and south aisles run the length of the nave. }{Gloomrest}{}{}{}{1.000}{}
+E {694}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {717}{s}{s}{4}{0}{}{1.000}{}{0.00}
+
+R {698}{0}{<268>}{Cathedral of Light North Aisle (w,e,n,s)}{<268>[ ]<088>}{The north aisle broadens where it meets the crossing and the north transept. The tall arches open south beneath the vast central vault, while another arch leads north into the transept. Carved stonework gathers around the pillars, its intricate lines following the curve of each arch. }{Gloomrest}{}{hallway}{}{1.000}{}
+E {696}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {700}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {701}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {702}{s}{s}{4}{0}{}{1.000}{}{0.00}
+
+R {699}{0}{}{Cathedral of Light Nave (s,n)}{ }{The eastern rows of pews stand beneath the soaring vault of the nave. Their dark wood contrasts with the grey stone floor, while carved arches rise on either side. The aisles lie north and south, and the broad interior continues towards the crossing and choir. }{Gloomrest}{}{}{}{1.000}{}
+E {696}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {715}{s}{s}{4}{0}{}{1.000}{}{0.00}
+
+R {700}{0}{<268>}{Cathedral of Light North Aisle (w,e,n,s)}{<268>[ ]<088>}{At the eastern end of the north aisle, the passage continues into the ambulatory. The crossing opens to the south and the north transept lies beyond an arch to the north. Ribbed vaults join overhead, resting on dark grey pillars whose carved surfaces soften the immense stonework. }{Gloomrest}{}{hallway}{}{1.000}{}
+E {698}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {703}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {704}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {705}{s}{s}{4}{0}{}{1.000}{}{0.00}
+
+R {701}{0}{}{Cathedral of Light Transept (e,s)}{ }{The north transept opens beneath a high vault beyond the north aisle. A broad arch to the south frames the aisle, while the transept continues east between pillars of dark grey stone. Carved bands follow the arches overhead, and the expansive floor is kept clear and orderly. }{Gloomrest}{}{}{}{1.000}{}
+E {698}{s}{s}{4}{0}{}{1.000}{}{0.00}
+E {703}{e}{e}{2}{0}{}{1.000}{}{0.00}
+
+R {702}{0}{}{Cathedral of Light Crossing (e,n,s)}{ }{The crossing forms a wide space beneath the meeting point of the cathedral's great vaults. Enormous piers support the arches overhead, their carved faces rising from the dark stone floor. The north and south aisles open on either side, and the crossing continues east towards the choir. }{Gloomrest}{}{}{}{1.000}{}
+E {698}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {713}{s}{s}{4}{0}{}{1.000}{}{0.00}
+E {705}{e}{e}{2}{0}{}{1.000}{}{0.00}
+
+R {703}{0}{}{Cathedral of Light Transept (w,s)}{ }{The eastern side of the north transept is bounded by dark stone walls and a sweeping vaulted ceiling. Tall stained glass breaks the severity of the masonry, and fine carvings border the arches. The transept continues west, with the north aisle accessible through the opening to the south. }{Gloomrest}{}{}{}{1.000}{}
+E {701}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {700}{s}{s}{4}{0}{}{1.000}{}{0.00}
+
+R {704}{0}{<268>}{Cathedral of Light Ambulatory (e,w)}{<268>[ ]<088>}{The north aisle gives way to the ambulatory, a vaulted passage running along the side of the choir. Its dark grey pillars carry finely carved arches, and the stone floor is smooth beneath them. The passage continues east around the cathedral's inner spaces and west towards the aisle. }{Gloomrest}{}{hallway}{}{1.000}{}
+E {700}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {706}{e}{e}{2}{0}{}{1.000}{}{0.00}
+
+R {705}{0}{}{Cathedral of Light Crossing (w,e,n,s)}{ }{The eastern part of the crossing opens towards the choir, framed by towering arches of grey stone. The aisles lie north and south, their smaller vaults joining the immense ceiling above. The open floor bears subtle geometric patterns cut into the stone, leading the eye towards the choir. }{Gloomrest}{}{}{}{1.000}{}
+E {700}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {712}{s}{s}{4}{0}{}{1.000}{}{0.00}
+E {702}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {719}{e}{e}{2}{0}{}{1.000}{}{0.00}
+
+R {706}{0}{<268>}{Cathedral of Light Ambulatory (w,e)}{<268>[ ]<088>}{The northern stretch of the ambulatory passes beneath a succession of stone vaults. Carved ribs join above the passage, and tall windows break the expanse of dark grey masonry. The floor curves gently towards the eastern end of the cathedral as the passage continues in both directions. }{Gloomrest}{}{hallway}{}{1.000}{}
+E {704}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {707}{e}{e}{2}{0}{}{1.000}{}{0.00}
+
+R {707}{0}{<268>}{Cathedral of Light Ambulatory (w,se)}{<268>[ ]<088>}{The north ambulatory bends around the eastern end of the cathedral. Narrow arches follow the curve of the dark stone wall, their carved details rising towards the vaulted ceiling. The passage leads west along the north side and southeast around the curve of the ambulatory. }{Gloomrest}{}{hallway}{}{1.000}{}
+E {706}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {708}{se}{se}{6}{0}{}{1.000}{}{0.00}
+
+R {708}{0}{<268>}{Cathedral of Light Ambulatory (sw,nw)}{<268>[ ]<088>}{The ambulatory curves around the eastern end of the cathedral beneath a fan of stone ribs. Tall stained glass windows follow the sweep of the outer wall, their intricate patterns framed by dark grey masonry. The passage bends northwest and southwest, joining the northern and southern stretches. }{Gloomrest}{}{hallway}{}{1.000}{}
+E {707}{nw}{nw}{9}{0}{}{1.000}{}{0.00}
+E {709}{sw}{sw}{12}{0}{}{1.000}{}{0.00}
+
+R {709}{0}{<268>}{Cathedral of Light Ambulatory (w,ne)}{<268>[ ]<088>}{The south ambulatory begins to curve around the eastern end of the cathedral. The dark grey wall follows the bend, punctuated by slender pillars and carved arches. The vaulted passage continues west along the south side and northeast around the end of the building. }{Gloomrest}{}{hallway}{}{1.000}{}
+E {708}{ne}{ne}{3}{0}{}{1.000}{}{0.00}
+E {710}{w}{w}{8}{0}{}{1.000}{}{0.00}
+
+R {710}{0}{<268>}{Cathedral of Light Ambulatory (w,e)}{<268>[ ]<088>}{The south ambulatory follows the cathedral's inner spaces beneath a sequence of high arches. Panels of stained glass stand above the dark stone walls, their patterns set within slender carved frames. The passage extends west towards the aisle and east towards the curve at its far end. }{Gloomrest}{}{hallway}{}{1.000}{}
+E {709}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {711}{w}{w}{8}{0}{}{1.000}{}{0.00}
+
+R {711}{0}{<268>}{Cathedral of Light Ambulatory (e,w)}{<268>[ ]<088>}{The south aisle meets the ambulatory beneath a broad arch of dark grey stone. Beyond it, the passage runs east along the side of the choir, sheltered by a high ribbed vault. The stone floor is carefully fitted, and the pillars bear intricate carvings around their bases. }{Gloomrest}{}{hallway}{}{1.000}{}
+E {710}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {712}{w}{w}{8}{0}{}{1.000}{}{0.00}
+
+R {712}{0}{<268>}{Cathedral of Light South Aisle (w,e,n,s)}{<268>[ ]<088>}{The eastern end of the south aisle joins the passage of the ambulatory. The crossing lies north between broad pillars, and the south transept opens on the other side. High above, the ribs of the vault meet in carved stone bosses, their lines drawing the eye along the aisle. }{Gloomrest}{}{hallway}{}{1.000}{}
+E {711}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {713}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {705}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {714}{s}{s}{4}{0}{}{1.000}{}{0.00}
+
+R {713}{0}{<268>}{Cathedral of Light South Aisle (w,e,n,s)}{<268>[ ]<088>}{The south aisle meets the crossing beneath a cluster of great stone arches. The central space opens to the north, while the south transept extends beyond the arch opposite. Fine carvings trace the edges of the pillars, lending detail to the otherwise massive dark grey stonework. }{Gloomrest}{}{hallway}{}{1.000}{}
+E {712}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {715}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {702}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {716}{s}{s}{4}{0}{}{1.000}{}{0.00}
+
+R {714}{0}{}{Cathedral of Light Transept (w,n)}{ }{The eastern side of the south transept rests beneath a great stone vault. Coloured panes in a tall window stand out against the dark grey masonry, and carved borders follow the curve of the arches. The transept continues west, while an opening to the north returns to the south aisle. }{Gloomrest}{}{}{}{1.000}{}
+E {712}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {716}{w}{w}{8}{0}{}{1.000}{}{0.00}
+
+R {715}{0}{<268>}{Cathedral of Light South Aisle (w,e,n)}{<268>[ ]<088>}{Tall stained glass windows rise along the outer wall of the south aisle, their intricate designs framed by dark stone. Across the passage, broad arches reveal the rows of pews in the nave to the north. The long aisle continues beneath a ceiling of intersecting stone ribs. }{Gloomrest}{}{hallway}{}{1.000}{}
+E {713}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {717}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {699}{n}{n}{1}{0}{}{1.000}{}{0.00}
+
+R {716}{0}{}{Cathedral of Light Transept (e,n)}{ }{A broad arch leads north from the south transept into the aisle. Dark stone pillars mark the edges of this open space, rising into a network of ribs across the high ceiling. The transept continues east over a floor of carefully fitted flagstones, worn but still even. }{Gloomrest}{}{}{}{1.000}{}
+E {713}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {714}{e}{e}{2}{0}{}{1.000}{}{0.00}
+
+R {717}{0}{<268>}{Cathedral of Light South Aisle (w,e,n)}{<268>[ ]<088>}{The south aisle stretches east and west beneath arches of dark grey stone. Carved patterns wind around the pillars, fading into the height of the vaulted ceiling. Between the pillars to the north, the wooden pews of the nave stand in neat rows across the broad floor. }{Gloomrest}{}{hallway}{}{1.000}{}
+E {715}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {718}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {697}{n}{n}{1}{0}{}{1.000}{}{0.00}
+
+R {718}{0}{<268>}{Cathedral of Light South Aisle (w,e,n)}{<268>[ ]<088>}{The south aisle begins at a wide arch leading west into the narthex. A line of massive pillars separates the passage from the nave to the north, where wooden pews stand in ordered rows. The aisle extends east beneath a high stone vault, its floor worn smooth along the well-used path. }{Gloomrest}{}{hallway}{}{1.000}{}
+E {717}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {692}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {695}{n}{n}{1}{0}{}{1.000}{}{0.00}
+
+R {719}{0}{}{Cathedral of Light Choir (e,w)}{ }{The choir is a broad, open space between the crossing and the raised sanctuary. Its dark stone floor is left clear beneath the lofty vault, giving ample room for gatherings and services. A short flight of stone steps rises east towards the sanctuary and its ornamented altar. }{Gloomrest}{}{}{}{1.000}{}
+E {705}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {720}{e}{e}{2}{0}{}{1.000}{}{0.00}
+
+R {720}{0}{}{Cathedral of Light Sanctuary (e,w)}{ }{The sanctuary stands above the choir, reached by stone steps from the west. A large ornamented altar dominates the space, its dark stone covered in precise and intricate carving. The vault rises high above it, and further steps lead east towards the elevated apse. }{Gloomrest}{}{}{}{1.000}{}
+E {719}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {721}{e}{e}{2}{0}{}{1.000}{}{0.00}
+
+R {721}{0}{<268>}{Cathedral of Light Apse (w)}{<268>{<178>+<268>}<088>}{The elevated apse curves around a statue of Avarith, the focus of the cathedral's most sacred space. Dark grey stone rises behind the figure, its surface worked with graceful carvings that follow the curve of the walls. High stained glass windows frame the statue beneath the sweeping vault. }{Gloomrest}{avarith}{shrine}{}{1.000}{}
+E {720}{w}{w}{8}{0}{}{1.000}{}{0.00}
+
+R {722}{0}{}{The Strand (e,w)}{ }{A boring an empty room (Gloomrest Style) }{Gloomrest}{}{}{}{1.000}{}
+E {347}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {723}{e}{e}{2}{0}{}{1.000}{}{0.00}
+
+R {723}{0}{}{The Strand (w,e,s)}{ }{A boring an empty room (Gloomrest Style) }{Gloomrest}{}{}{}{1.000}{}
+E {722}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {724}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {725}{s}{s}{4}{0}{}{1.000}{}{0.00}
+
+R {724}{0}{}{The Strand (w,e,s)}{ }{A boring an empty room (Gloomrest Style) }{Gloomrest}{}{}{}{1.000}{}
+E {723}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {726}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {727}{s}{s}{4}{0}{}{1.000}{}{0.00}
+
+R {725}{0}{<228>}{The Strand Gardens (e,s,n)}{<228>{ }<088>}{A boring an empty room (Gloomrest Style) }{Gloomrest}{}{park}{}{1.000}{}
+E {723}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {731}{s}{s}{4}{0}{}{1.000}{}{0.00}
+E {727}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {730}{se}{se}{6}{0}{}{1.000}{}{0.00}
+
+R {726}{0}{}{The Strand (s,w)}{ }{A boring an empty room (Gloomrest Style) }{Gloomrest}{}{}{}{1.000}{}
+E {724}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {728}{s}{s}{4}{0}{}{1.000}{}{0.00}
+
+R {727}{0}{<228>}{The Strand Gardens (e,w,s,n)}{<228>{ }<088>}{A boring an empty room (Gloomrest Style) }{Gloomrest}{}{park}{}{1.000}{}
+E {724}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {728}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {730}{s}{s}{4}{0}{}{1.000}{}{0.00}
+E {725}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {731}{sw}{sw}{12}{0}{}{1.000}{}{0.00}
+
+R {728}{0}{}{The Strand (w,s,n)}{ }{A boring an empty room (Gloomrest Style) }{Gloomrest}{}{}{}{1.000}{}
+E {726}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {727}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {729}{s}{s}{4}{0}{}{1.000}{}{0.00}
+
+R {729}{0}{}{The Strand (w,n)}{ }{A boring an empty room (Gloomrest Style) }{Gloomrest}{}{}{}{1.000}{}
+E {728}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {730}{w}{w}{8}{0}{}{1.000}{}{0.00}
+
+R {730}{0}{<228>}{The Strand Gardens (e,w,n)}{<228>{ }<088>}{A boring an empty room (Gloomrest Style) }{Gloomrest}{}{park}{}{1.000}{}
+E {729}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {731}{w}{w}{8}{0}{}{1.000}{}{0.00}
+E {727}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {725}{nw}{nw}{9}{0}{}{1.000}{}{0.00}
+
+R {731}{0}{<268>}{The Strand Gardens (e,n)}{<268>{<178>+<268>}<088>}{A boring an empty room (Gloomrest Style) }{Gloomrest}{therynd}{shrine}{}{1.000}{}
+E {730}{e}{e}{2}{0}{}{1.000}{}{0.00}
+E {725}{n}{n}{1}{0}{}{1.000}{}{0.00}
+E {727}{ne}{ne}{3}{0}{}{1.000}{}{0.00}
+
+R {732}{0}{<088>}{The Flask & Flint (w)}{<088>[<128>$<088>]<088>}{The scent of dried herbs and sharp spirits hangs in the air of the Flask & Flint. Bundles of leaves and flowers dangle from the rafters above shelves crowded with labelled jars, stoppered potions and neatly wrapped parcels. A broad counter bears the stains of countless experiments, with a mortar and pestle beside a tangle of glass tubes and copper vessels. Beyond it, flintlock pistols and long guns rest in a polished wooden rack, their metal fittings gleaming among powder horns and small tools. The mingled aromas of sulphur and fragrant roots lend the shop an intriguing, faintly dangerous character. A door to the west leads back to Market Street. }{Gloomrest}{alchemist}{shop}{}{1.000}{}
+E {164}{w}{w}{8}{0}{}{1.000}{}{0.00}
+
+R {733}{0}{<088>}{The Gilded Sigil (s)}{<088>[<128>$<088>]<088>}{A soft, steady glow illuminates the Gilded Sigil, catching on threads of gold worked into the dark hangings along its walls. Shelves hold trays of polished crystals, delicate runes and small jars of shimmering powders, each carefully labelled. Charms, amulets and other curious arcane objects rest beneath glass upon a carved wooden counter. Behind it, an open workbench is crowded with silver tools, scraps of parchment and a circle of intricate sigils etched into its surface. The faint scent of incense lingers in the still air, while a door to the south opens onto Lower Main Street. }{Gloomrest}{mystic}{shop}{}{1.000}{}
+E {325}{s}{s}{4}{0}{}{1.000}{}{0.00}
+
+R {734}{0}{<088>}{The Evenstar (s)}{<088>[<128>$<088>]<088>}{The Evenstar is a jeweller's shop, filled with glittering displays of rings, necklaces, and other fine jewellery. The air smells faintly of polished metal and gemstones, and the counter is neatly arranged with various precious items. A door to the west leads back to Market Street. }{Gloomrest}{jeweller}{shop}{}{1.000}{}
+E {23}{s}{s}{4}{0}{}{1.000}{}{0.00}

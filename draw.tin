@@ -93,7 +93,7 @@
 }
 
 #if {"$draw[hpbar]" == "on"} {
-	#var hpbar[height] 3
+	#var hpbar[height] 4
 } {
 	#var hpbar[height] 0
 }

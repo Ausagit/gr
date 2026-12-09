@@ -52,7 +52,7 @@
 		mapupdate
 	};
 
-    #map get roomvnum current_vnum;
+	#map get roomvnum current_vnum;
     
     #switch {$current_vnum} {
         #case 427 {
@@ -66,7 +66,15 @@
         #case 451 {
             #nop city hall;
             #map go 452;
-        }
+        };
+		#case 558 {
+			#nop entering blackspire;
+			#map go 559;
+		};
+		#case 165 {
+			#nop entering CoL;
+			#map go 690;
+		}
     }
 }
 
@@ -403,50 +411,8 @@
 
 /* Area map moves */
 
-#action {Cathedral of Light (w)} {#map go 165}
+#nop #action {Cathedral of Light Entrance} {#map go 690}
 #action {^Death gestures nonchalantly towards you with a pale hand and you find yourself} {#map go 32}
 #action {^You find yourself unable to leave the immediate vicinity of the statue} {#map undo}
-/* Transports */
-#NOP Amazon Research Center
-/*
-#act {^Stretching your somewhat stiff legs you head out of the plane.} {#map goto 32571}
-#act {^A Small Airfield (leave)} {#map goto 32570} {1}
-
-#NOP Android
-#act {BING! The button light goes off and the elevator doors open.} {enter elevator}
-#act {The elevator jerks to a halt and the doors open.} {out}
-#act {The elevator is already here. How about you enter it?} {enter elevator}
-*/
-
-
-
-/* House avoid for followers */
-#NOP Using high weight instead of avoid so paths into house will still work, but pathing will avoid it going through town
-/*
-#alias homeavoid {
-	#map at 152 {#map set roomweight 100};
-}
-
-#alias homefollow {
-	#map at 152 {#map set roomweight 1};
-}
-*/
-
-#NOP Search Room Nouns (built by MIP)
-#nop TODO
-/*
-#alias {sn} {
-	#var noun_cnt &{nouns[]};
-	#loop 1 &{nouns[]} cnt {
-		exa $nouns[$cnt];
-		search $nouns[$cnt]
-	};
-	#delay 0.5 {
-		#if {$noun_cnt < &{nouns[]}} {
-			#echo {<128>New items found!  Search again!<088>}
-		}
-	}
-}
-*/
 
 #class mapper close

@@ -103,7 +103,7 @@
 #variable terrains[stairs]            {{col} {<278>} {sym} {<278>.@.<088>}};
 #variable terrains[sun]               {{col} {<138>} {sym} {<138> * <088>}};
 #variable terrains[swamp]             {{col} {<228>} {sym} {<228>; ;<088>}};
-#variable terrains[temple]            {{col} {<268>} {sym} {<268>{<178>+<268>}<088>}};
+#variable terrains[shrine]            {{col} {<268>} {sym} {<268>{<178>+<268>}<088>}};
 #variable terrains[townsquare]        {{col} {<238>} {sym} {<238>[ ]<088>}};
 #variable terrains[tower]             {{col} {<238>} {sym} {<238>] [<088>}};
 #variable terrains[trail_ew]          {{col} {<238>} {sym} {<238>. .<088>}};
